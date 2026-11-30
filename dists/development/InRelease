@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 all
+Codename: development
+Components: main
+Date: Mon, 30 Nov 2026 17:02:48 +0000
+Label: NOX OS Development
+Origin: NOX OS
+Suite: development
+MD5Sum:
+ 925d2c476a10ef58b0abf833b1cba6ee              162 Release
+ 582216efc7e9f6059c2b36ef31c5a6c8            27527 main/binary-all/Packages
+ 71c04c2c5d50c2908f284742fac84dae            10244 main/binary-all/Packages.gz
+ 582216efc7e9f6059c2b36ef31c5a6c8            27527 main/binary-amd64/Packages
+ 71c04c2c5d50c2908f284742fac84dae            10244 main/binary-amd64/Packages.gz
+SHA1:
+ 4ddc3b402d86c0c0e5536d616957d1b995ef75b8              162 Release
+ 7f7c191bf94dcbb91d04cc8ef185c7198a1fdcbd            27527 main/binary-all/Packages
+ d66894c6a3485f70152514c9611d63f3917fbabb            10244 main/binary-all/Packages.gz
+ 7f7c191bf94dcbb91d04cc8ef185c7198a1fdcbd            27527 main/binary-amd64/Packages
+ d66894c6a3485f70152514c9611d63f3917fbabb            10244 main/binary-amd64/Packages.gz
+SHA256:
+ 84d15721dc951feef98dfa94d497a9e90697273a9320daf527d608151cd8cae3              162 Release
+ a237b835dc9c7c68a059d97ddd6aa4ae70c36d21d9721d1dc48b4a7755dbd9b1            27527 main/binary-all/Packages
+ 91e61f5be9314203b742796b2b7eb07c93009e952a8f11eebdd2d7ddedd8d68d            10244 main/binary-all/Packages.gz
+ a237b835dc9c7c68a059d97ddd6aa4ae70c36d21d9721d1dc48b4a7755dbd9b1            27527 main/binary-amd64/Packages
+ 91e61f5be9314203b742796b2b7eb07c93009e952a8f11eebdd2d7ddedd8d68d            10244 main/binary-amd64/Packages.gz
+SHA512:
+ 327e4773087fbc4b80264320f4f573f96157050dd38fa23b837235b04b3ca499c376640da10b8004e0b237e2ebb2f99f65b27a4bd35dd7060d9a102cc9cbcebc              162 Release
+ b088f326eb54d03e1e949c15353d729d3cfbe49ca7018a5dad7a2af3ee7e1eea852942c60fbd214003d805a4c8c57c9bfc902f8e65732e2a80c4c3716c16d4e1            27527 main/binary-all/Packages
+ e0ef4838db6e122a19722eb09c414e2eb9bcffea46c77636aeddd5a9293c3184c54d6736aee0c2b7c194028fbbfc0601f14f97ca55cd0f0662939873059f82a0            10244 main/binary-all/Packages.gz
+ b088f326eb54d03e1e949c15353d729d3cfbe49ca7018a5dad7a2af3ee7e1eea852942c60fbd214003d805a4c8c57c9bfc902f8e65732e2a80c4c3716c16d4e1            27527 main/binary-amd64/Packages
+ e0ef4838db6e122a19722eb09c414e2eb9bcffea46c77636aeddd5a9293c3184c54d6736aee0c2b7c194028fbbfc0601f14f97ca55cd0f0662939873059f82a0            10244 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRYAq0gqNyIgiTi5hGkW2mCMwW99gUCaw2sOAAKCRCkW2mCMwW9
+9ivTAQCtyh25bjzKugoojAWJuxC6nZiF52PKgvAiHp4UqkphJAD+OfXqv4eZdHJK
+/imjO+oOhm4X3SAkCmd4Uf1erx0OLAc=
+=uf2S
+-----END PGP SIGNATURE-----

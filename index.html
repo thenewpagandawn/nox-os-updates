@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOX OS 1.0 — sistemul de operare al THE NEW PAGAN DAWN</title>
+<meta name="description" content="NOX OS 1.0: sistem de operare desktop pentru laptopuri și PC-uri, cu disc criptat, asistent AI local și actualizări semnate.">
+<meta property="og:title" content="NOX OS 1.0">
+<meta property="og:description" content="Sistemul de operare desktop al THE NEW PAGAN DAWN. Disc criptat, Nix AI local, actualizări semnate.">
+<meta property="og:image" content="assets/bun-venit.jpg">
+<link rel="icon" href="assets/nox-icon.png">
+<style>
+  :root{
+    --bg:#08071a; --bg2:#120d2e; --card:rgba(255,255,255,.045); --line:rgba(255,255,255,.09);
+    --text:#f3efe6; --muted:#b9b3c9; --gold:#e3b341; --red:#c8312f; --violet:#7c5cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--text);
+       background:radial-gradient(1200px 600px at 70% -10%,rgba(124,92,255,.28),transparent 60%),
+                  radial-gradient(900px 500px at -10% 30%,rgba(200,49,47,.16),transparent 60%),
+                  linear-gradient(180deg,var(--bg),var(--bg2));min-height:100vh;line-height:1.6}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  nav img{height:40px}
+  nav .links a{color:var(--muted);margin-left:26px;font-size:.95rem}
+  nav .links a:hover{color:var(--text);text-decoration:none}
+  .hero{text-align:center;padding:56px 0 30px}
+  .pill{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;
+        padding:6px 14px;font-size:.85rem;color:var(--muted);margin-bottom:22px}
+  .pill b{color:var(--gold)}
+  h1{font-size:clamp(2.3rem,5.5vw,4rem);line-height:1.1;font-weight:800;letter-spacing:-.02em}
+  h1 span{background:linear-gradient(90deg,var(--gold),#f08a4b,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{max-width:720px;margin:20px auto 0;color:var(--muted);font-size:1.15rem}
+  .cta{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:600;font-size:1rem}
+  .btn.primary{background:linear-gradient(90deg,var(--gold),#e8803f);color:#1a1205}
+  .btn.ghost{border:1px solid var(--line);color:var(--text);background:var(--card)}
+  .btn:hover{text-decoration:none;filter:brightness(1.08)}
+  .shot{margin:54px auto 0;max-width:1000px;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+        box-shadow:0 30px 90px rgba(0,0,0,.55),0 0 0 1px rgba(124,92,255,.15)}
+  .shot img{display:block;width:100%}
+  section{padding:84px 0 10px}
+  h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:750;letter-spacing:-.01em;text-align:center}
+  .sub{text-align:center;color:var(--muted);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card .ico{font-size:1.6rem}
+  .card h3{margin:10px 0 6px;font-size:1.1rem}
+  .card p{color:var(--muted);font-size:.97rem}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:40px}
+  figure{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  figure img{display:block;width:100%}
+  figcaption{padding:10px 14px;color:var(--muted);font-size:.9rem}
+  table{width:100%;border-collapse:collapse;margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600;font-size:.9rem}
+  tr:last-child td{border-bottom:0}
+  .ok{color:#5fd38a;font-weight:600}.soon{color:var(--muted)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:40px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;
+               border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--red));color:#160d05;font-weight:800;margin-bottom:10px}
+  .step p{color:var(--muted);font-size:.95rem}
+  code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85em;background:rgba(255,255,255,.07);
+       padding:2px 6px;border-radius:6px;word-break:break-all}
+  .box{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .box p+p{margin-top:8px}
+  footer{margin-top:90px;border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.88rem}
+  footer p+p{margin-top:8px}
+  @media (max-width:640px){nav .links{display:none}.hero{padding-top:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <img src="assets/nox-logo.png" alt="NOX OS">
+    <div class="links">
+      <a href="#functii">Funcții</a><a href="#capturi">Capturi</a><a href="#editii">Ediții</a><a href="#obtine">Obține NOX</a><a href="#actualizari">Actualizări</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="pill">Lansare · <b>NOX OS 1.0</b> · ediția Home · Stable</div>
+    <h1>Sistemul de operare al<br><span>THE NEW PAGAN DAWN</span></h1>
+    <p class="lead">Un desktop modern și sigur pentru laptopurile și PC-urile echipei: disc criptat din prima zi, un asistent AI care lucrează pe calculatorul tău și actualizări semnate, totul în limba română.</p>
+    <div class="cta">
+      <a class="btn primary" href="#obtine">Obține NOX OS</a>
+      <a class="btn ghost" href="#functii">Ce aduce</a>
+    </div>
+    <div class="shot"><img src="assets/bun-venit.jpg" alt="Desktopul NOX OS cu ecranul de bun venit"></div>
+  </header>
+
+  <section id="functii">
+    <h2>Gândit pentru munca de zi cu zi</h2>
+    <p class="sub">Siguranță, confidențialitate și simplitate, fără compromisuri.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🔐</div><h3>Disc criptat</h3><p>Datele sunt protejate cu LUKS2 încă de la instalare. Parola se cere o singură dată, pe ecranul NOX.</p></div>
+      <div class="card"><div class="ico">🤖</div><h3>Nix AI, local</h3><p>Un asistent care citește documente, PDF-uri și poze (inclusiv text scanat) direct pe calculator. Nu trimite nimic în cloud.</p></div>
+      <div class="card"><div class="ico">🛡️</div><h3>Centrul de securitate</h3><p>Firewall, criptare, actualizări și antivirus, cu starea lor reală, verificată, și butoane pentru a le aduce la zi.</p></div>
+      <div class="card"><div class="ico">🔄</div><h3>Actualizări semnate</h3><p>Îmbunătățirile vin dintr-un depozit cu semnătură digitală și se instalează din Centrul de aplicații.</p></div>
+      <div class="card"><div class="ico">🌐</div><h3>Gata de lucru</h3><p>Chrome, LibreOffice și marcajele serviciilor TNPD sunt configurate din prima clipă.</p></div>
+      <div class="card"><div class="ico">🕯️</div><h3>Confidențialitate implicită</h3><p>Fără telemetrie, fără AI în cloud și fără control de la distanță activat implicit.</p></div>
+    </div>
+  </section>
+
+  <section id="capturi">
+    <h2>Cum arată</h2>
+    <p class="sub">Capturi din NOX OS 1.0, ediția Home.</p>
+    <div class="gallery">
+      <figure><img src="assets/pornire.jpg" alt="Ecranul de pornire NOX" loading="lazy"><figcaption>Pornire</figcaption></figure>
+      <figure><img src="assets/instalator.jpg" alt="Instalatorul NOX" loading="lazy"><figcaption>Instalator în română</figcaption></figure>
+      <figure><img src="assets/disc-criptat.jpg" alt="Parola discului criptat" loading="lazy"><figcaption>Disc criptat</figcaption></figure>
+      <figure><img src="assets/nix-ai.jpg" alt="Nix AI analizând o imagine" loading="lazy"><figcaption>Nix AI citește o imagine</figcaption></figure>
+      <figure><img src="assets/setari.jpg" alt="Setări în modul întunecat" loading="lazy"><figcaption>Setări · mod întunecat</figcaption></figure>
+      <figure><img src="assets/actualizari.jpg" alt="Actualizări NOX" loading="lazy"><figcaption>Actualizări semnate</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="editii">
+    <h2>O familie de ediții</h2>
+    <p class="sub">Același nucleu, NOX Core, adaptat fiecărui rol.</p>
+    <table>
+      <tr><th>Ediție</th><th>Pentru</th><th>Stare</th></tr>
+      <tr><td><b>NOX Home</b></td><td>membri, voluntari, uz personal</td><td class="ok">Disponibilă · 1.0</td></tr>
+      <tr><td><b>NOX Professional</b></td><td>personal tehnic și administrare</td><td class="soon">În pregătire</td></tr>
+      <tr><td><b>NOX Enterprise</b></td><td>stații TNPD administrate central</td><td class="soon">În pregătire</td></tr>
+      <tr><td><b>NOX Studio</b></td><td>creație audio, video și grafică</td><td class="soon">În pregătire</td></tr>
+    </table>
+  </section>
+
+  <section id="obtine">
+    <h2>Obține NOX OS</h2>
+    <p class="sub">NOX OS se distribuie membrilor și echipei THE NEW PAGAN DAWN.</p>
+    <div class="steps">
+      <div class="step"><h3>Cere imaginea</h3><p>Scrie Departamentului Tehnic la <a href="mailto:tehnic@thenewpagandawn.eu">tehnic@thenewpagandawn.eu</a>. Primești imaginea de instalare și o licență NOX.</p></div>
+      <div class="step"><h3>Verific-o</h3><p>Compară suma SHA-256 a fișierului cu cea primită odată cu imaginea.</p></div>
+      <div class="step"><h3>Fă un stick</h3><p>Scrie imaginea pe un stick de cel puțin 8 GB, cu Rufus în modul imagine DD.</p></div>
+      <div class="step"><h3>Instalează</h3><p>Pornește de pe stick în modul UEFI, alege criptarea discului și creează-ți contul.</p></div>
+    </div>
+    <div class="box">
+      <p><b>Cerințe:</b> procesor x86-64 cu minimum 2 nuclee, 8 GB RAM și 40 GB spațiu, firmware UEFI. Recomandat: 4 nuclee, 16 GB RAM (și pentru Nix AI) și SSD.</p>
+    </div>
+  </section>
+
+  <section id="actualizari">
+    <h2>Actualizări</h2>
+    <p class="sub">Calculatoarele cu NOX primesc automat îmbunătățirile din acest depozit semnat.</p>
+    <div class="box">
+      <p>Depozit APT: <code>https://thenewpagandawn.github.io/nox-os-updates/</code> · canale <code>stable</code> și <code>development</code></p>
+      <p>Cheia de semnare: <a href="nox-archive-keyring.gpg">nox-archive-keyring.gpg</a> · amprenta <code>5802 AD20 A8DC 8882 24E2 E611 A45B 6982 3305 BDF6</code></p>
+      <p>Pe sistemele NOX nu e nevoie de nicio configurare: actualizările apar în Centrul de aplicații → Actualizări.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© THE NEW PAGAN DAWN · Departamentul Tehnic · <a href="mailto:tehnic@thenewpagandawn.eu">tehnic@thenewpagandawn.eu</a></p>
+    <p>NOX OS se bazează pe Ubuntu și pe GNOME. Ubuntu este marcă înregistrată a Canonical Ltd.; GNOME este marcă a GNOME Foundation. NOX OS nu este afiliat și nu este aprobat de acestea. Componentele open-source își păstrează licențele proprii.</p>
+  </footer>
+</div>
+</body>
+</html>

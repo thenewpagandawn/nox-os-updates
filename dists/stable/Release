@@ -1,0 +1,31 @@
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Tue, 01 Dec 2026 00:27:40 +0000
+Label: NOX OS Stable
+Origin: NOX OS
+Suite: stable
+MD5Sum:
+ ad4fd8bd372dae05cf6f1af17c7df6a9              147 Release
+ 9912eae6947b4cfe7eeba20c51e1f201            26623 main/binary-all/Packages
+ 16c2cb88f2e4b5c4f7525539914a3ac6            10191 main/binary-all/Packages.gz
+ 9912eae6947b4cfe7eeba20c51e1f201            26623 main/binary-amd64/Packages
+ 16c2cb88f2e4b5c4f7525539914a3ac6            10191 main/binary-amd64/Packages.gz
+SHA1:
+ 61bd8e80be5eaedecda76b46b2c4400c6353e393              147 Release
+ b3f71466ab6801b8ec0e34d46da543f9e1e2fbd7            26623 main/binary-all/Packages
+ 7c526abd96b8dd5c430841e45ccf1ef193d77851            10191 main/binary-all/Packages.gz
+ b3f71466ab6801b8ec0e34d46da543f9e1e2fbd7            26623 main/binary-amd64/Packages
+ 7c526abd96b8dd5c430841e45ccf1ef193d77851            10191 main/binary-amd64/Packages.gz
+SHA256:
+ d508d44a7488c6becddf3dcb4c1a84c8e96311367962d5c1e896f68e9e8f2ebb              147 Release
+ aef1e01a648d1cbfd5deca7686c25c47e13e178e6771e114dd978e5b8a784734            26623 main/binary-all/Packages
+ 25c1f3efd98ac1a008ae0bf3dd8e0a47bd57d4232b6d6109b2dafc345d66e2df            10191 main/binary-all/Packages.gz
+ aef1e01a648d1cbfd5deca7686c25c47e13e178e6771e114dd978e5b8a784734            26623 main/binary-amd64/Packages
+ 25c1f3efd98ac1a008ae0bf3dd8e0a47bd57d4232b6d6109b2dafc345d66e2df            10191 main/binary-amd64/Packages.gz
+SHA512:
+ c9d1c5b7ec397963d6d9978e7c5338573feaba8f92ff6b875e126887a2e0fd52e59a1b3d3aaf03f7fc19cb9a7332044f64a9f8d0f7835c0e74b82a177569071b              147 Release
+ 0bb9d8d2de6ca9cb8a3b09eadac4aa95b23d337d2eb7fc6fb669cc7c1a020b7a20f5d9e6d43b98afcf0692627da2ec4b36f221922ad75cba22fc34f5e8caa274            26623 main/binary-all/Packages
+ e91dacb97423da692239c6e098186e66315e26b2cbd0ec66d5bdb2c35265365e60bbd0faa8e1f5731f390f8bd34b647ea4acd2816bc01634aa8855e7d89f572b            10191 main/binary-all/Packages.gz
+ 0bb9d8d2de6ca9cb8a3b09eadac4aa95b23d337d2eb7fc6fb669cc7c1a020b7a20f5d9e6d43b98afcf0692627da2ec4b36f221922ad75cba22fc34f5e8caa274            26623 main/binary-amd64/Packages
+ e91dacb97423da692239c6e098186e66315e26b2cbd0ec66d5bdb2c35265365e60bbd0faa8e1f5731f390f8bd34b647ea4acd2816bc01634aa8855e7d89f572b            10191 main/binary-amd64/Packages.gz

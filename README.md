@@ -1,116 +1,196 @@
-# NOX OS – Official Software Repository
+# NOX OS – Official Package Repository
 
-**Official software distribution and update infrastructure for NOX OS**
+**The official software distribution and update repository for NOX OS.**
 
-Welcome to the official NOX OS software repository, maintained by THE NEW PAGAN DAWN.
+[![Repository](https://img.shields.io/badge/Repository-Official-7c5cff)](https://github.com/thenewpagandawn/nox-os-updates)
+[![Stable](https://img.shields.io/badge/Channel-Stable-success)](https://thenewpagandawn.github.io/nox-os-updates/dists/stable/)
+[![Development](https://img.shields.io/badge/Channel-Development-orange)](https://thenewpagandawn.github.io/nox-os-updates/dists/development/)
 
-This repository provides the package distribution infrastructure used by NOX OS to deliver software updates, security patches, system components, and maintenance releases.
+## Overview
 
-## About NOX OS
+This repository hosts the official APT package distribution infrastructure for **NOX OS**, the operating system developed and maintained by **THE NEW PAGAN DAWN**.
 
-NOX OS is an independent Linux-based operating system built around security, privacy, reliability, and user autonomy.
+It provides the software packages, distribution metadata, cryptographic signatures, checksums and release documentation required by NOX OS to receive and install system updates.
 
-The project aims to provide a modern computing environment with a strong focus on:
+The repository is published through GitHub Pages and is designed to work with APT-compatible package management systems.
 
-- System security and integrity.
-- Data protection and encryption.
-- Verified software distribution.
-- Cryptographically signed updates.
-- Reliable package management.
-- Long-term system maintainability.
-- Integration with Nix AI, the NOX OS intelligent assistant.
+## Official Repository
+
+**APT Repository URL**
+
+https://thenewpagandawn.github.io/nox-os-updates/
+
+**GitHub Repository**
+
+https://github.com/thenewpagandawn/nox-os-updates
+
+**Published branch:** `gh-pages`
+
+## Distribution Channels
+
+Two package distribution channels are maintained:
+
+| Channel | Purpose |
+|---|---|
+| `stable` | Stable NOX OS packages and approved updates |
+| `development` | Development packages and updates |
+
+### Repository Configuration
+
+| Property | Value |
+|---|---|
+| Origin | NOX OS |
+| Label | NOX OS Stable / NOX OS Development |
+| Components | `main` |
+| Architectures | `amd64`, `all` |
+| Package format | Debian `.deb` |
+| Package manager | APT |
+| Repository metadata | Debian APT |
+| Publication | GitHub Pages |
 
 ## Repository Structure
-
-This repository hosts the official NOX OS package distribution infrastructure.
 
 ```text
 nox-os-updates/
 │
-├── assets/                 # Repository assets
-├── changelogs/             # Release and update changelogs
-├── dists/                  # APT distribution metadata
-├── licenses/               # Software licensing information
-├── pool/                   # Debian package archive
-├── SHA256SUMS              # Package integrity checksums
-├── nox-archive-keyring.gpg # Repository signing keyring
-├── index.html              # Repository landing page
-└── patch-notes.html        # Update and patch information
+├── assets/
+│
+├── changelogs/
+│   ├── stable/
+│   └── development/
+│
+├── dists/
+│   ├── stable/
+│   │   ├── InRelease
+│   │   ├── Release
+│   │   └── main/
+│   │
+│   └── development/
+│       ├── InRelease
+│       ├── Release
+│       └── main/
+│
+├── licenses/
+│
+├── pool/
+│   ├── stable/
+│   └── development/
+│
+├── .nojekyll
+├── SHA256SUMS
+├── index.html
+├── patch-notes.html
+└── nox-archive-keyring.gpg
 ```
 
-## Package Distribution
+The repository contains the package archive, APT distribution metadata, release information, changelogs and public signing key.
 
-NOX OS uses an APT-compatible package repository structure.
+## Package Ecosystem
 
-Packages are organized according to Debian repository conventions, allowing compatible package management tools to retrieve and install software.
+The repository distributes NOX OS components, including:
 
-Repository metadata is maintained under `dists/`, while distributable packages are stored in `pool/`.
+- `nox-os-release` – NOX OS release information.
+- `nox-update-client` – update management.
+- `nox-archive-keyring` – repository signing keyring.
+- `nox-installer` – installation components.
+- `nox-security-ui` – security interface.
+- `nox-home-encryption` – home encryption components.
+- `nox-nix-ai-client` – Nix AI client.
+- `nox-app-center` – application center.
+- `nox-antivirus` – antivirus components.
+- `nox-support` – support components.
+- `nox-admin-tools` – administration tools.
 
-## Security and Integrity
+Additional packages provide desktop integration, themes, media utilities, development tools and edition-specific functionality.
 
-Security is a fundamental component of NOX OS.
+## Security and Package Verification
 
-The repository infrastructure incorporates:
+Repository integrity and authenticity are supported through cryptographic verification mechanisms.
 
-- GPG-based repository signing.
-- Cryptographic package verification.
-- SHA-256 integrity checksums.
-- A dedicated repository archive keyring.
-- Controlled update publication.
-- Regular repository maintenance and re-signing.
+### APT Repository Signatures
 
-Users should only install packages from trusted NOX OS distribution channels and verify repository signatures before accepting updates.
+The repository publishes signed `InRelease` metadata.
 
-**Important:** SHA-256 checksums verify file integrity, while GPG signatures establish authenticity when verified against a trusted public key.
+APT clients can verify the metadata signatures using the trusted NOX OS archive signing key.
 
-## Updates and Maintenance
+### Archive Signing Key
 
-The repository is maintained through automated and manual maintenance procedures.
+Public keyring:
 
-These procedures include:
+https://thenewpagandawn.github.io/nox-os-updates/nox-archive-keyring.gpg
 
-- Repository metadata generation.
-- Package publication.
-- Checksum generation.
-- Repository signing and re-signing.
-- Changelog maintenance.
-- Update and patch documentation.
+Fingerprint:
 
-Stable repository metadata is maintained through periodic maintenance and signing operations.
+```text
+5802 AD20 A8DC 8882 24E2 E611
+A45B 6982 3305 BDF6
+```
 
-## Supported Platforms
+### Integrity Checksums
 
-This repository is intended for NOX OS installations and compatible APT-based environments.
+The repository provides a `SHA256SUMS` manifest for package integrity verification.
 
-Compatibility depends on the package architecture, distribution release, and dependency requirements.
+APT Release metadata also includes SHA-256 and SHA-512 checksums for repository index files.
 
-## Installation and Configuration
+**Security recommendation:** Always verify the repository signing key fingerprint through an independently trusted NOX OS communication channel before importing the key. Never bypass APT signature verification.
 
-Repository configuration instructions will be provided through the official NOX OS installation and administration documentation.
+## Release Management
 
-Do not manually add this repository to production systems unless the corresponding distribution, release, signing key, and installation instructions have been verified.
+The repository maintains separate stable and development distribution channels.
 
-## Project Governance
+Release information and update documentation are available at:
+
+- [Stable distribution](https://thenewpagandawn.github.io/nox-os-updates/dists/stable/)
+- [Development distribution](https://thenewpagandawn.github.io/nox-os-updates/dists/development/)
+- [Release notes and changelog](https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html)
+- [SHA256SUMS](https://thenewpagandawn.github.io/nox-os-updates/SHA256SUMS)
+
+Package updates are distributed through the NOX OS update infrastructure and the integrated application management interface.
+
+## NOX OS
+
+NOX OS is an independently developed Linux-based desktop operating system maintained by THE NEW PAGAN DAWN.
+
+The project focuses on:
+
+- System security and encrypted storage.
+- User privacy and local data processing.
+- Centralized system configuration.
+- Signed software distribution.
+- Integrated system administration.
+- Local AI assistance through Nix AI.
+
+The operating system is based on Ubuntu, with additional NOX-specific components and customizations.
+
+## Official Project Information
 
 **Project:** NOX OS  
 **Organization:** THE NEW PAGAN DAWN  
-**Repository:** nox-os-updates  
-**Distribution:** GitHub Pages  
-**Branch:** gh-pages  
-**License:** Individual package licenses apply. See the `licenses/` directory.
+**Technical Department:** NOX OS Technical Department
 
-## Official Resources
+- Official organization: https://thenewpagandawn.eu/
+- Project announcement: https://thenewpagandawn.eu/stiri/lansare-nox-os-1-0-sistemul-de-operare-tnpd
+- Package repository: https://github.com/thenewpagandawn/nox-os-updates
+- Repository website: https://thenewpagandawn.github.io/nox-os-updates/
+- Technical support: tehnic@thenewpagandawn.eu
 
-- NOX OS – Official Project: https://nox-os.org
-- GitHub – THE NEW PAGAN DAWN: https://github.com/
-- Repository Changelogs: `changelogs/`
-- Patch Notes: `patch-notes.html`
+## Licensing
 
-## Disclaimer
+NOX OS includes independently developed components and third-party software.
 
-NOX OS is an independently developed operating system project.
+Individual packages and their respective dependencies are distributed under their applicable licenses.
 
-All software distributed through this repository remains subject to its respective licensing terms. Third-party components retain their original copyrights and licenses.
+See the `licenses/` directory for available licensing information.
+
+Ubuntu, Linux, GNOME and other third-party trademarks and software remain the property of their respective owners.
+
+## Maintenance
+
+This repository is maintained by THE NEW PAGAN DAWN's technical team.
+
+For technical issues, repository-related questions or package distribution concerns, contact:
+
+**tehnic@thenewpagandawn.eu**
 
 ---
 

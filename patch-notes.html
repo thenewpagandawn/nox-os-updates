@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.10.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.11.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -86,9 +86,16 @@
   </nav>
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
-    <p class="sub">Toate versiunile publicate în depozitul semnat (<code>stable</code> și <code>development</code>). Calculatoarele NOX le primesc automat din Centrul de aplicații → Actualizări.</p>
+    <p class="sub"></p>
+    <article class="rel" id="v1.0.11">
+      <h3>NOX OS 1.0.11 <span class="tag">ultima versiune</span></h3>
+      <p class="date">3 decembrie 2026</p>
+      <ul>
+        <li><b>Diagnostic grafic pentru criptarea folderului personal:</b> aplicația „Diagnostic criptare folder personal NOX” verifică în mod read-only pachetul, fscrypt, integrarea PAM și starea directoarelor. Raportul poate fi salvat pe Desktop. Nu deblochează și nu modifică fișiere.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.10">
-      <h3>NOX OS 1.0.10 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.10</h3>
       <p class="date">3 decembrie 2026</p>
       <ul>
         <li><b>Corectare integrare PAM pentru criptarea folderului personal:</b> profilele <code>fscrypt</code> și <code>nox-home-encryption</code> sunt activate separat la configurarea pachetului, astfel încât hook-urile de deblocare fscrypt să fie instalate explicit.</li>

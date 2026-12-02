@@ -1,0 +1,98 @@
+nox-update-client (1.0.11) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.11.
+  * Toate noutățile NOX OS 1.0.11:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.11
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.10) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.10.
+  * Toate noutățile NOX OS 1.0.10:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.10
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.9) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.9.
+  * Toate noutățile NOX OS 1.0.9:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.9
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.8) stable; urgency=medium
+
+  * Notele de versiune ale fiecărui pachet sunt incluse și în sistem
+    (/usr/share/doc/<pachet>/changelog.Debian.gz).
+  * Toate noutățile NOX OS 1.0.8:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.8
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.7) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.7.
+  * Toate noutățile NOX OS 1.0.7:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.7
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.6) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.6.
+  * Toate noutățile NOX OS 1.0.6:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.6
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.5) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.5.
+  * Toate noutățile NOX OS 1.0.5:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.5
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.4) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.4.
+  * Toate noutățile NOX OS 1.0.4:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.4
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.3) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.3.
+  * Toate noutățile NOX OS 1.0.3:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.3
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.2) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.2.
+  * Toate noutățile NOX OS 1.0.2:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.2
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.1) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.1.
+  * Toate noutățile NOX OS 1.0.1:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.1
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-update-client (1.0.0) stable; urgency=medium
+
+  * Prima versiune Stable a NOX OS, ediția Home: desktop în limba română, Nix
+    AI local, Centrul de securitate, Centrul de aplicații și actualizări
+    semnate.
+  * Toate noutățile NOX OS 1.0.0:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.0
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 01 Dec 2026 12:00:00 +0200

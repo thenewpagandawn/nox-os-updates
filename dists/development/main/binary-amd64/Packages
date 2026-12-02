@@ -1,34 +1,34 @@
 Package: nox-admin-tools
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: htop, lshw, smartmontools, nvme-cli, gnome-disk-utility
-Filename: pool/development/nox-admin-tools_1.0.1_all.deb
-Size: 856
-MD5sum: 6c3605eccafa7f27c2ccf44d0e5eab03
-SHA1: 04ee6590c83a05aa83cdef71c5d9d48c441f357f
-SHA256: 24a7ffb3d2fd5b6f046a6594f28407d07a0cd9917f19045422679893d4e31eab
-SHA512: 4647ae69f262ddd03453988956074820287aa2b1ebf9f2b25c90765a5df57fd26037a5c7c556299236ab654b3e923379f96b27cfaf7e48c8b7dcc4c2783c1613
+Filename: pool/development/nox-admin-tools_1.0.2_all.deb
+Size: 860
+MD5sum: f99496ba01fd0f5e0a00ea2b28791f83
+SHA1: 2de1c628e908cda9b2fe7c6208fcc67b20341f75
+SHA256: 4bf4b992cc0afcf6be257950a746377873cad66a8762e26ad8931b5d2f895084
+SHA512: 648573c0266412c61033ff46b86bc9c1a090fd652856647ad6f0606e53006b75f589843ca9d76b96f120b576e6846c47142c645a5a2720208e322762ef8633be
 Description: NOX administration utilities (Professional)
  Bundle of Ubuntu archive packages selected for NOX. Licences stay those of
  the upstream packages (see OD-010); NOX adds no code here.
 
 Package: nox-antivirus
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: utils
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: clamav, clamav-freshclam, inotify-tools, libnotify-bin, xdg-user-dirs
 Recommends: clamtk
-Filename: pool/development/nox-antivirus_1.0.1_all.deb
+Filename: pool/development/nox-antivirus_1.0.2_all.deb
 Size: 2148
-MD5sum: 3e0cb45b94ea1937c57de5573edd63c1
-SHA1: e09f0653cda4411db97da7e861bf0a1134dda852
-SHA256: 9e2c5df5b1ab35fc5d7ff825e427ad8cd5623df53fdf79dceff2528412eba34e
-SHA512: cf455b6faad3f8a607e08c2677ea41251d78b2e8ae95f2dc63ff0826187fbe6e0670ba8da9f785524dd599ef3e8df25d8f013e7af16fc17a47036b12a05fa6d9
+MD5sum: 0e759e384ba082d436d4398caac26c82
+SHA1: a79d24318e4d18eeb258830cf3e7c3eaf3565b79
+SHA256: b21d2a31d697873fd3bad4259407d1564561d7172cf89e5444c4f91b1a9eeeac
+SHA512: f65adb230e9dc45c1ee71f98ed43504b9b7dffeaafa69cb9d451db42f3281b1a26b7327c4d37b8289304d0f1f31de26d796d4cbc3ee86ce467dadb4a4e515d79
 Description: NOX antivirus: ClamAV with automatic scanning of downloads
  Free ClamAV antivirus: signatures are updated automatically (freshclam, at
  least daily, TNPD IT&C policy), every new file in the Downloads folder is
@@ -38,17 +38,17 @@ Description: NOX antivirus: ClamAV with automatic scanning of downloads
 
 Package: nox-app-center
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: gnome-software, packagekit, libglib2.0-bin
-Filename: pool/development/nox-app-center_1.0.1_all.deb
+Filename: pool/development/nox-app-center_1.0.2_all.deb
 Size: 1956
-MD5sum: cb35eef635b470402f51e90dc2bb8a22
-SHA1: c682ef81aa666f39feae21e5b31e907aec702828
-SHA256: dd8213533b6d4b34311e502eafac8a7e6bda12eb8061e115332a9d1eb69167de
-SHA512: a68893d878689768e9f66693497acd2ae634578d5135635987ef4894e363f9e3b2a0dc3a8c93a5c928f99ff5496d7f50cf3c1a6924a7d9ad7ba781bb5c3f113d
+MD5sum: 24798d45cd319db0891fb827a0fdb188
+SHA1: 5795390634a8934f3eb4abbd355a04107b226a20
+SHA256: f0d14440b08dcd2fd3b1996617627be27b6f90c0f3786d3e3657a52c37c68c91
+SHA512: 22081d97a770cd4aada70ce36db545a5173a7580c94f1043c54a3ecae0535e00eec1a4fa8c05a9887eb2cd4906b7638b9b3ea97c3f3f75c65d490a0c84436d59
 Description: NOX App Center (Development)
  GNOME Software presented as "NOX App Center" (ADR-004): search, categories,
  details with package source, install, remove and updates for DEB packages
@@ -57,16 +57,16 @@ Description: NOX App Center (Development)
 
 Package: nox-archive-keyring
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: important
 Section: misc
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
-Filename: pool/development/nox-archive-keyring_1.0.1_all.deb
+Filename: pool/development/nox-archive-keyring_1.0.2_all.deb
 Size: 1412
-MD5sum: a357e8e234979103e2ac588109a7fa74
-SHA1: 5baa93cdbde28801127883f9482351508daf8c55
-SHA256: 0bea1ad2118bf5fa804252ba42d72d2d08f92cff6455b74ad0cf3f9caee3982f
-SHA512: 82b0f955ce8c006c4d5ec90ec37267282dec31c02c690811183b001937818e3ac3c35baf913773d3838358a0c7fc8628e3637094e4f57598631f8461e4f32e8b
+MD5sum: 2e1c80cd5e2ebf5699dab6a037dabe73
+SHA1: 9cb36a58dedfaad69083dccf815c9ac66c2d32d3
+SHA256: 27974122b685e697a2f7377bffe6b67656caa75bd4e77cfcd8089f46a7f03c00
+SHA512: 043379849ea26bde89d864e17c42c3bc89ce88ce6da2ea95f951630ec7612810b25830471419d4118800044d66f4f16678d4dc1b5ddc6878be80c478e58c4cc8
 Description: NOX OS archive key and update source
  Public key that signs the NOX OS update repository, and the APT source
  https://thenewpagandawn.github.io/nox-os-updates/ (signature checked with Signed-By). Updates arrive through the NOX
@@ -74,17 +74,17 @@ Description: NOX OS archive key and update source
 
 Package: nox-boot-theme
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: x11
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: plymouth, plymouth-label
-Filename: pool/development/nox-boot-theme_1.0.1_all.deb
-Size: 412332
-MD5sum: bb674d3e086f184c03fab5835f4874de
-SHA1: b9d34d53beaf558acd9caf0e3f4af4d4d76efdef
-SHA256: 0eb09f457023ce586535b395cbf9c1c06786d619ba443005576d7608d03aadb9
-SHA512: 73131377908e3ed28925180ed8317fbb16476f29288e792c235afe7ad54889d0e45908a1a5f5302a27442efe73d340214d0ea5b0c8ee8fe9fdb18df017606079
+Filename: pool/development/nox-boot-theme_1.0.2_all.deb
+Size: 412352
+MD5sum: 75d49b291f25cdcb9ae7c702c8086d93
+SHA1: c519c70d12ea7cc7567e2fc7b059263cba417884
+SHA256: 7d4c670d34ab1d8519b7ec455cb45206c176a49288c39da805e958e2e458193c
+SHA512: 5bf00bd2a3783b5a843194bad9844c01dbe91033b01d5f59f02b962229ebc14ce8f71e28d28d2a68db0f6a9e0694ee9105865ade7e96f63b228856e75cadbcb4
 Description: NOX OS boot splash and boot menu name (Development)
  Plymouth theme "nox" (NOX logo on the NOX night background, with a
  password prompt for encrypted disks) and the GRUB menu entry name
@@ -93,17 +93,17 @@ Description: NOX OS boot splash and boot menu name (Development)
 
 Package: nox-chrome-setup
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: web
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, gnupg, apt, systemd, dconf-cli, libglib2.0-bin
-Filename: pool/development/nox-chrome-setup_1.0.1_all.deb
-Size: 4376
-MD5sum: dea130eefacc77bafbc2c88660aef582
-SHA1: 82230306f91dedc9b693fbeb49e7d45d84cbe87a
-SHA256: 755d422dad4b3e8702226ffe5ab178f7cae77f0d003f8f706c37a40778dec43d
-SHA512: 364c148ae7148410725441a52f5daa2b5d0470c67bb37818dbc980581e3e8c2abf41b2d90dc488f9e6a5930b4131e4f70b05883394ca3061c24cbc76f61d1469
+Filename: pool/development/nox-chrome-setup_1.0.2_all.deb
+Size: 4372
+MD5sum: c3933e25c470c6ec7a2fea7d21a6d9a9
+SHA1: 458bcb0788056e3d8de35b5caf750c150cc045e3
+SHA256: bc391ec740591a82ad26ef1e8ac9d735abe420b2ae5bc19dda929243a827bdaf
+SHA512: 490c5cb3f8bcbfe30812039a936c0f6087c55d4c9df63688dbf88a80ba3d30d20995c7e72503c602ed71f4e91f7da6b9a4a6eb124e03f67ec0cf9a3a83a2272b
 Description: Install Google Chrome and AnyDesk from the vendors' signed repositories (first boot)
  Owner decision 2026-11-30: Google Chrome must be on NOX computers. Chrome may
  not be redistributed inside the NOX image, so this package installs it from
@@ -117,36 +117,36 @@ Description: Install Google Chrome and AnyDesk from the vendors' signed reposito
 
 Package: nox-container-tools
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: podman
 Recommends: buildah, distrobox
-Filename: pool/development/nox-container-tools_1.0.1_all.deb
+Filename: pool/development/nox-container-tools_1.0.2_all.deb
 Size: 840
-MD5sum: 781a1e919efebc2d99fd31c66b3dcc5c
-SHA1: 385ee1159c31f5ecd9fe84d68518046321d2fc52
-SHA256: e78654fd1f5f4856585ab79432c891731832e76a7a7011469726aae52fb1409e
-SHA512: 280f2248f21872e8fd82c157d77b5407451c38c372701bbeac18499311b81bd30dc7a9fe1ddceafcc2fd57d27f630b9703ac0ea50579e3a0dd8c10a76700a036
+MD5sum: 104abb0b781c05f2f5a87a307a41c53b
+SHA1: b4995263da6c0d1ead050a31d80bc0a6c66cc072
+SHA256: a495dff55f0c8523f1290b9d38ae7d80c7aa672b3c6eafed2efb81781f67c2a2
+SHA512: c75b326cbf0754f7fe9e6615d7ba49cfd2dfa95b51f08b74a2dd202ee88e619295fdd5580e0c5a1a25ace858c460a73145abfec0860ce01a716fc360aeb5a4e6
 Description: NOX container tools (Professional)
  Bundle of Ubuntu archive packages selected for NOX. Licences stay those of
  the upstream packages (see OD-010); NOX adds no code here.
 
 Package: nox-core-config
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: gsettings-desktop-schemas, libglib2.0-bin, ufw, apparmor, unattended-upgrades, init-system-helpers
 Conflicts: whoopsie, ubuntu-report, ubuntu-insights, popularity-contest
-Filename: pool/development/nox-core-config_1.0.1_all.deb
+Filename: pool/development/nox-core-config_1.0.2_all.deb
 Size: 3072
-MD5sum: a324a20111bb0b7725986c004d77110d
-SHA1: 5c9e69e82f401972a8aa9ac538e71d4c9196c881
-SHA256: 84d930b4c314d019d25625c4168318050e253b0d6517603ba71e44126f1df719
-SHA512: 06f0e97e8203c5d5225f23b5d67912abd3b2643be8e2f73dfd893e0c0071740950dbfb42e0678984d9e1453c0ec2a2b40bbb3b61f5f00bc5996f5a4c5fcc2e6d
+MD5sum: 80c1312bd893cbd0df63df106304b40f
+SHA1: 12002fc0248a807f07c26c0976329090febc518e
+SHA256: 18bf27f182ff94f912f4a4fcd1fa6f4f159b309890c8011d8f99134d94e81a11
+SHA512: 0c49ca8357ba2f11c1d843e30577fb16cce22e0eba928314281ab404807adfdb8601a7d5672d9db85ee1f3939e7012d646f0b6905138f1796979bcbe6817375f
 Description: NOX OS Core defaults (Development)
  Privacy and security defaults for all NOX editions: no crash/usage
  reporting, automatic screen lock after 5 minutes of inactivity
@@ -157,56 +157,56 @@ Description: NOX OS Core defaults (Development)
 
 Package: nox-creative-pack
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: gimp, inkscape
 Recommends: darktable
 Suggests: krita
-Filename: pool/development/nox-creative-pack_1.0.1_all.deb
-Size: 852
-MD5sum: 695b46d88467846a90a646bb2a9a4fe1
-SHA1: 45194355ca70f1ad687be7db21dbb761b3a4b0e8
-SHA256: e52e11f49c36d22e67220ad84e64b85e33dd2fe752e2bb4533d3f4775a6be375
-SHA512: dc7dbb62c14ff59c7be894f9a0971e251900219f884aa05b2c84680c14881d834b2f46a0299b90d9555ba728378e4be531af505bd3b6a1fbd6d7bb8a440d3a91
+Filename: pool/development/nox-creative-pack_1.0.2_all.deb
+Size: 856
+MD5sum: f777d0e29b43df4ea5d1c47f6fad2dd7
+SHA1: 1a63221cc8059f2e6e6b1b053dcc9358cbee46b4
+SHA256: bcb237d46ae9fc3cbc83d7a8444c4dc65f2e52b85bee157b447ef7d89fc31544
+SHA512: c2922976ccc272e358a9cdf43f7cf3c263abef2e212d9f4087dde1967753cb2e9f984bd905c3fff41632140cb19324a23646ffd1b2b6ac188732a78670456a1d
 Description: NOX creative applications (Studio)
  Bundle of Ubuntu archive packages selected for NOX. Licences stay those of
  the upstream packages (see OD-010); NOX adds no code here.
 
 Package: nox-dev-tools
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: git, build-essential, make, python3-venv, curl, jq, shellcheck
-Filename: pool/development/nox-dev-tools_1.0.1_all.deb
+Filename: pool/development/nox-dev-tools_1.0.2_all.deb
 Size: 864
-MD5sum: 631ad78ddbb34057b1e2a5462e189e12
-SHA1: 82f638a64175b576ee1d6d38a1538c3225555b0c
-SHA256: 76ed6af6e7fab8cf1db0449ce13fec2d40725df49a51c7a5ebb536b5747045a9
-SHA512: a96fef63fea94c6133bc4883b330a9ea3aa2d602e7e7a139d89d2671d0f40c9501cf41bc47ed18c2471696890816bcc92eec5ad0966f0ae56848e68c9524eef0
+MD5sum: 812020554251de59d8f6e79d75328849
+SHA1: bfc2340cceb916a2944ffbfe66d6074aef4b28cb
+SHA256: 191dc04917ff640c55d16a85b0ef57adfffdf3a5c4e4aa7a0c682693ab0604e3
+SHA512: 784b0d5fec5890cd0af53af667e1ae62391812a407eeb234273b16c23da166fbe91bc11a5795564820d621976140106f07ec1656156fd7390d77523de2c4039b
 Description: NOX developer tools (Professional)
  Bundle of Ubuntu archive packages selected for NOX. Licences stay those of
  the upstream packages (see OD-010); NOX adds no code here.
 
 Package: nox-edition-enterprise-dev
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Provides: nox-edition
-Depends: nox-os-release (= 1.0.1), nox-core-config (= 1.0.1), nox-update-client (= 1.0.1), nox-security-ui (= 1.0.1), nox-theme (= 1.0.1), nox-welcome (= 1.0.1), nox-support (= 1.0.1), nox-webapps (= 1.0.1), nox-chrome-setup (= 1.0.1), nox-tools (= 1.0.1), nox-license (= 1.0.1), nox-home-encryption (= 1.0.1), nox-antivirus (= 1.0.1), nox-app-center (= 1.0.1), nox-nix-ai-client (= 1.0.1)
+Depends: nox-os-release (= 1.0.2), nox-core-config (= 1.0.2), nox-update-client (= 1.0.2), nox-security-ui (= 1.0.2), nox-theme (= 1.0.2), nox-welcome (= 1.0.2), nox-support (= 1.0.2), nox-webapps (= 1.0.2), nox-chrome-setup (= 1.0.2), nox-tools (= 1.0.2), nox-license (= 1.0.2), nox-home-encryption (= 1.0.2), nox-antivirus (= 1.0.2), nox-app-center (= 1.0.2), nox-nix-ai-client (= 1.0.2)
 Recommends: nox-tnpd-wallpaper
 Conflicts: nox-edition
-Filename: pool/development/nox-edition-enterprise-dev_1.0.1_all.deb
+Filename: pool/development/nox-edition-enterprise-dev_1.0.2_all.deb
 Size: 1148
-MD5sum: 010db9a14a4d9065e449815e72131c76
-SHA1: 3ed6b6a9adf341dc03a44799b2aa11429bd5342b
-SHA256: 79a331355cdb0058c557d86f3b64422360a3908c4893948d9420ee1a308d464e
-SHA512: aeadfab6f0dd3fe8cc4fb199a2f4b28be265160a320e854111d2aff3cfbe91dee1de666d8e8e3fc25c012370b7b9964b4770317859a6c3c81bbfa92b46f4ff60
+MD5sum: 5bb7fcba481bf9dfc02f225d4725f124
+SHA1: 57797bf41d3945daf9e366358c532e31ecf246bc
+SHA256: 32882339dfb817dfa6976b34e857bdd448c492a974b0b0b56201e361c53ee706
+SHA512: b003e8a8158102fd04d793a11b4c7c3b4756a112afc1f7c315877737c36bb8e3fae90d2e44cbf82efa5a4f5eba9a8625bf6e9dcecc54bb261e3f5c523c510999
 Description: NOX Enterprise - Development subset
  Generated from project/editions/enterprise.yaml (version 1.0.0).
  Includes only NOX packages that exist today.
@@ -217,20 +217,20 @@ Description: NOX Enterprise - Development subset
 
 Package: nox-edition-home-dev
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Provides: nox-edition
-Depends: nox-os-release (= 1.0.1), nox-core-config (= 1.0.1), nox-update-client (= 1.0.1), nox-security-ui (= 1.0.1), nox-theme (= 1.0.1), nox-welcome (= 1.0.1), nox-support (= 1.0.1), nox-webapps (= 1.0.1), nox-chrome-setup (= 1.0.1), nox-tools (= 1.0.1), nox-license (= 1.0.1), nox-home-encryption (= 1.0.1), nox-antivirus (= 1.0.1), nox-app-center (= 1.0.1), nox-nix-ai-client (= 1.0.1)
+Depends: nox-os-release (= 1.0.2), nox-core-config (= 1.0.2), nox-update-client (= 1.0.2), nox-security-ui (= 1.0.2), nox-theme (= 1.0.2), nox-welcome (= 1.0.2), nox-support (= 1.0.2), nox-webapps (= 1.0.2), nox-chrome-setup (= 1.0.2), nox-tools (= 1.0.2), nox-license (= 1.0.2), nox-home-encryption (= 1.0.2), nox-antivirus (= 1.0.2), nox-app-center (= 1.0.2), nox-nix-ai-client (= 1.0.2)
 Recommends: nox-tnpd-wallpaper, nox-media-pack
 Conflicts: nox-edition
-Filename: pool/development/nox-edition-home-dev_1.0.1_all.deb
+Filename: pool/development/nox-edition-home-dev_1.0.2_all.deb
 Size: 1136
-MD5sum: fe742f5a52497d7ca086ef05f177305f
-SHA1: eb60302d70252a5775638cf3a8732bba660f5854
-SHA256: e3ebec8d28339832949647fb1fc483bec43d45b637c3206ebcbd3c8beb8805ed
-SHA512: 9ef63ce4f06e7e3a5027708822df7cc0227e471a72f22db1bf9f0df7fdf24ecd6a9930ff844180c1b2783d35c78a0ebbfa7a0cdda727ad13facb771534b5b278
+MD5sum: 673a647a680d5473b11d6154501dbdfd
+SHA1: f285c9188b4e8d1be6b8c671a3ddfa5e8a5f9bc7
+SHA256: 9170af13f039a0e0c351a8ffadfd8cf7c78328feb461812e1412981bc528548a
+SHA512: d9d8a56c5340e751b8e8435502214d41d450543f3afcf1fe83931d97798fb9226124f70d91e31ba154d38c88e7986d8ac6c3ada0084df17bfa283ba31f66226c
 Description: NOX Home - Development subset
  Generated from project/editions/home.yaml (version 1.0.0).
  Includes only NOX packages that exist today.
@@ -239,20 +239,20 @@ Description: NOX Home - Development subset
 
 Package: nox-edition-professional-dev
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Provides: nox-edition
-Depends: nox-os-release (= 1.0.1), nox-core-config (= 1.0.1), nox-update-client (= 1.0.1), nox-security-ui (= 1.0.1), nox-theme (= 1.0.1), nox-welcome (= 1.0.1), nox-support (= 1.0.1), nox-webapps (= 1.0.1), nox-chrome-setup (= 1.0.1), nox-tools (= 1.0.1), nox-license (= 1.0.1), nox-home-encryption (= 1.0.1), nox-antivirus (= 1.0.1), nox-app-center (= 1.0.1), nox-nix-ai-client (= 1.0.1), nox-dev-tools (= 1.0.1)
+Depends: nox-os-release (= 1.0.2), nox-core-config (= 1.0.2), nox-update-client (= 1.0.2), nox-security-ui (= 1.0.2), nox-theme (= 1.0.2), nox-welcome (= 1.0.2), nox-support (= 1.0.2), nox-webapps (= 1.0.2), nox-chrome-setup (= 1.0.2), nox-tools (= 1.0.2), nox-license (= 1.0.2), nox-home-encryption (= 1.0.2), nox-antivirus (= 1.0.2), nox-app-center (= 1.0.2), nox-nix-ai-client (= 1.0.2), nox-dev-tools (= 1.0.2)
 Recommends: nox-tnpd-wallpaper, nox-container-tools, nox-admin-tools
 Conflicts: nox-edition
-Filename: pool/development/nox-edition-professional-dev_1.0.1_all.deb
+Filename: pool/development/nox-edition-professional-dev_1.0.2_all.deb
 Size: 1152
-MD5sum: b6dd047e29cc533e0b5c7f8eeb4596ee
-SHA1: c3a806a83e7c4192a64ced5046d2b584a45dd3b4
-SHA256: 8dc5f3456f844b0850427fbefbb7dd30bd11e1ec8b76175af3785b7ad5be163b
-SHA512: 88ca3dbf8f90c2ab0bb93bdcc690e40ea289f637f99c9d02eddceb20f5caa74821b906750ed84f5d47b19d81d4337567d4b3b9f413087ff27c0a31d59e5ddb54
+MD5sum: 6716ee7dae9f7275dbe883766a103c38
+SHA1: 3721657b33e7e346cafa4bd78f7e5c478b9f553c
+SHA256: 7b714949eee633cdc68591aa38439767e4191e56a223267e1b9084a1dac96bc0
+SHA512: f1ba40664bd40cf44e0743d662c8a2cfc65e41bc8cb71a52ad44349a61aa5b51e394600fab847adf97712f539e811e918cb789e3c9c3abac4258814555efd2e5
 Description: NOX Professional - Development subset
  Generated from project/editions/professional.yaml (version 1.0.0).
  Includes only NOX packages that exist today.
@@ -261,20 +261,20 @@ Description: NOX Professional - Development subset
 
 Package: nox-edition-studio-dev
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Provides: nox-edition
-Depends: nox-os-release (= 1.0.1), nox-core-config (= 1.0.1), nox-update-client (= 1.0.1), nox-security-ui (= 1.0.1), nox-theme (= 1.0.1), nox-welcome (= 1.0.1), nox-support (= 1.0.1), nox-webapps (= 1.0.1), nox-chrome-setup (= 1.0.1), nox-tools (= 1.0.1), nox-license (= 1.0.1), nox-home-encryption (= 1.0.1), nox-antivirus (= 1.0.1), nox-app-center (= 1.0.1), nox-nix-ai-client (= 1.0.1), nox-creative-pack (= 1.0.1)
+Depends: nox-os-release (= 1.0.2), nox-core-config (= 1.0.2), nox-update-client (= 1.0.2), nox-security-ui (= 1.0.2), nox-theme (= 1.0.2), nox-welcome (= 1.0.2), nox-support (= 1.0.2), nox-webapps (= 1.0.2), nox-chrome-setup (= 1.0.2), nox-tools (= 1.0.2), nox-license (= 1.0.2), nox-home-encryption (= 1.0.2), nox-antivirus (= 1.0.2), nox-app-center (= 1.0.2), nox-nix-ai-client (= 1.0.2), nox-creative-pack (= 1.0.2)
 Recommends: nox-tnpd-wallpaper, nox-media-tools
 Conflicts: nox-edition
-Filename: pool/development/nox-edition-studio-dev_1.0.1_all.deb
+Filename: pool/development/nox-edition-studio-dev_1.0.2_all.deb
 Size: 1148
-MD5sum: 73a38662ff6a6dcf6f5c19d85ec36dbf
-SHA1: a48c801a72ba93cf102bf285ea6bc7f1055faafd
-SHA256: 282af0c112e428072294259fb59e0d70f833d1b0681fa6d2d84eae7ae92576b1
-SHA512: 30eccfebae10faea171fb30b6bf5e4dfa9d4be7835c6428f73f5c5b30d1c13f04788b7f769874f7b350f4ec55dbecb68ee27b9012a12aa2ba5f9014583add2f6
+MD5sum: 09785fd3c7b33f0865edf56ea9374386
+SHA1: 5ae86db4bd0051bdbe7344e22eda0e4f3ddd0380
+SHA256: e9274f98628d2674f070c6a596a130baa34da0ead563ad1c0eff31ed097e3d78
+SHA512: 1a38b465c97c89b8432f07f4d3cb3be943b42b672a16364e2c4000222381637b5e5c4b84cefb55a51fe14cfbc5702b15e2f7adb58b6a2cc5017ffd0aeb6742c7
 Description: NOX Studio - Development subset
  Generated from project/editions/studio.yaml (version 1.0.0).
  Includes only NOX packages that exist today.
@@ -283,17 +283,17 @@ Description: NOX Studio - Development subset
 
 Package: nox-home-encryption
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, fscrypt, libpam-fscrypt, e2fsprogs, procps, systemd, libpam-runtime
-Filename: pool/development/nox-home-encryption_1.0.1_all.deb
-Size: 7316
-MD5sum: dd9a53fd41fbe1de536206176c5ee63a
-SHA1: 4f61a1816941a07dcc632294de1453718d0a2e0e
-SHA256: 637b825a4017da70afd8e518d4598578a15055a9df12a965d3d48ebe837772a5
-SHA512: b8f4a403393fd15127bf3b70f163f504c28fe6da6b0f9316613378bbe7ab08c3dacc6921f4138bb2c9f7d896f32c48d5bbed8d349d857a9724acbcc81b9775e1
+Filename: pool/development/nox-home-encryption_1.0.2_all.deb
+Size: 7532
+MD5sum: 7a49c8fe4dff5751a538e63386dcaf9b
+SHA1: c2d83b927443573923a6f286312ea469d0f18835
+SHA256: a16bad3dcd0c84fe30b3c0a5068fe1081479e7ccbb951797fe17d4b431995c0a
+SHA512: a111cfa277e052278648d98d5b439a47f3d58c9a3ac928e1fcdd8fcedc05ba8aa56f1f848e91e4539f9c3259ef0cde22bb2f53cddeaea86c452837e9e0ef7df7
 Description: NOX OS per-user home-folder encryption (ADR-018)
  Each person's home folder is encrypted with fscrypt using a key protected by
  their login password: it is unlocked when they log in and locked when their
@@ -306,17 +306,17 @@ Description: NOX OS per-user home-folder encryption (ADR-018)
 
 Package: nox-installer
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: calamares, casper, rsync, cryptsetup, dosfstools, squashfs-tools, grub-efi-amd64-signed, shim-signed, efibootmgr, sudo
-Filename: pool/development/nox-installer_1.0.1_all.deb
-Size: 280776
-MD5sum: 29ad4cd903c29b14050aa779f93a2232
-SHA1: 394909e1aa232b25e4e62faaca81da8055541f88
-SHA256: 4e8118c8cae43bdd9acd3cf16d5b203666c7a17ebf784628a5ea89df0695ca84
-SHA512: f9bb9a4c85ba72070867297f1e02cf6c32e689de542fbe3da9530967dd28b831e349f41d30f9c0ae52744be1dc9418b02d8b0f531fc322997f88666ed305feb6
+Filename: pool/development/nox-installer_1.0.2_all.deb
+Size: 280784
+MD5sum: a5a8610ba39699bb1de9938c7b19fc5a
+SHA1: 76b2553f7b35b7308fad2741b6b5a53df929b63f
+SHA256: 1faa62a76cdab754e0d3a803adb02a3cd565554024ed944973f10b36cba10840
+SHA512: 7bfa3116bfd3b20633a9901bec81a7e4bb1684a23359c7a0cc6787516438bbc18f3a2bee7c907969ecabba01ae735207f2271c9cb7681bd93c51ba1f71835e07
 Description: NOX OS installer configuration (live ISO only)
  Calamares configuration, steps and NOX branding used by the NOX OS live ISO
  (ADR-002). Disk changes happen only after the summary page is confirmed.
@@ -325,18 +325,18 @@ Description: NOX OS installer configuration (live ISO only)
 
 Package: nox-license
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, gpgv, systemd
 Recommends: nox-archive-keyring
-Filename: pool/development/nox-license_1.0.1_all.deb
-Size: 7012
-MD5sum: 3ee2e73614ca2e2960acaad0fedf184a
-SHA1: 760b8747338917be1b5f1cc8c12f2fed7506f846
-SHA256: 5215da7fc7593e7191e75afee4fb9b315f9a9706d387ea441e2d3a4df284ea2f
-SHA512: 87bfd1dae54f538d16ad481be10fb369408fed894355a2a2a346e0140edd03fb5dad9de76a5af815b92b3743867bd999f74e992f70844841ce906ef510231adf
+Filename: pool/development/nox-license_1.0.2_all.deb
+Size: 7008
+MD5sum: 6191c447e428dc5da8eb77d9225c0a93
+SHA1: 67b84237b94c253ce9a0d0dd0f645a86ece7e19f
+SHA256: 129599fb7a5b31c241784094a10220559a35edcc114654914442c80608127940
+SHA512: e04278d837a9ad8c72c131498d1aee9569b4644ae4a082857a9d9b5901c9abeeeb489b746d71697e53b3d5d61ad1f156aee617f4bb53ae4babe4fd63518d1800
 Description: NOX OS licence activation and periodic verification (ADR-016)
  Activation with a TNPD licence code and a check every 6 hours against the
  licence status list published by TNPD with the NOX updates (signed with the
@@ -347,54 +347,54 @@ Description: NOX OS licence activation and periodic verification (ADR-016)
 
 Package: nox-media-pack
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: vlc, gstreamer1.0-plugins-good
 Recommends: gstreamer1.0-libav
-Filename: pool/development/nox-media-pack_1.0.1_all.deb
-Size: 844
-MD5sum: 4f5182a78e97bdf2427af56ca7c0e130
-SHA1: 31fb9939d31347933fb23cf2afd0d9649c74a523
-SHA256: 366a6f71e1b7f57aa8bb9eb40d65681704831506b734a5c4a937174b083376a3
-SHA512: 6353c277ceeaaebd55a4c585e58947488d124053d45d9778003208df93e5c5890206dbc4240152263d0583e6afcca907689920f1dcd82afbee3005af88bebbe1
+Filename: pool/development/nox-media-pack_1.0.2_all.deb
+Size: 848
+MD5sum: 54c0deb52c6f1f5a53c055387dd2015b
+SHA1: 49ef99dc220dc59e41137db38e13a5775be3cacb
+SHA256: c4e334fb0fde042cb739fd1c8c3828ca6c2a000cc3f6cd96229645a9ebff2804
+SHA512: a0158e56175a194f027a513ba58c1c61800eb7f46ed0b7a4c06ac2eaf63d5385444c20d347d211e842872bdd392ab91b7e3d1899be4083648e256112901bc254
 Description: NOX media playback (Home)
  Bundle of Ubuntu archive packages selected for NOX. Licences stay those of
  the upstream packages (see OD-010); NOX adds no code here.
 
 Package: nox-media-tools
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: metapackages
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: audacity
 Recommends: kdenlive
 Suggests: obs-studio
-Filename: pool/development/nox-media-tools_1.0.1_all.deb
+Filename: pool/development/nox-media-tools_1.0.2_all.deb
 Size: 852
-MD5sum: 4e0a97a7be17a3cfb65d97eec3ff7383
-SHA1: 4659c5580bd0021d76c8a45bb2667736c311c7cb
-SHA256: 1ac58d0c334d8fb0323c3c0331a0838662bb26fefeec7f69eed9aa20e9a1d39d
-SHA512: b4b7529fa9cb0ea92bfa501ff69310aa86d0d0146e14558011e83baa8d1288ec18f77fdedb44f3a83808044dc52a5f716695885dfbc978e09c23a78115fb842e
+MD5sum: 1b08099004ce097a2b802380f847d57e
+SHA1: caf2895677bf01f4b50da82c7f497551574bf20c
+SHA256: f4eefa198efa9be24e703a9734136cafb699e2e20945eeb76c97de840e8f7e22
+SHA512: e58d629ecc6ae51d8df4ef82a9bef98078e8c25d68dc9280fc7ab63b55ae0284875edccfa75fe9f05d9468954fc43665db010a2dbb32d1022e12ae9b3fc1762c
 Description: NOX audio/video production tools (Studio)
  Bundle of Ubuntu archive packages selected for NOX. Licences stay those of
  the upstream packages (see OD-010); NOX adds no code here.
 
 Package: nox-nix-ai-client
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: utils
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, llama.cpp-tools, libglib2.0-bin, gnome-software, tesseract-ocr, tesseract-ocr-ron, tesseract-ocr-eng, poppler-utils
-Filename: pool/development/nox-nix-ai-client_1.0.1_all.deb
-Size: 14800
-MD5sum: 7c4a269da0c5a0997e9509e0888aa20d
-SHA1: d9b9a9b06b2dcda6483e44201fa594808be862bd
-SHA256: c23a93118e94a530240e0060c2c6d397e940e45aaffce6e265d7b2a3bfce7441
-SHA512: af3bfa0494bfb7e5f701e17c0d293d24175b6f1a4f7b4aaa928959c889274367ac19211335349ef0760304ad0a7b36a0c09297ebaf38198a690fbecda2b155bb
+Filename: pool/development/nox-nix-ai-client_1.0.2_all.deb
+Size: 14808
+MD5sum: 0c165d6081581de0d1b89fee5d712010
+SHA1: 13735598a7a37bdaf512b45a9bff09868525088f
+SHA256: 2e8522b13f929757407fc5f0460e24c92e72dca448cfa98d09ef4f5583d236cf
+SHA512: 6830bee093d111161099202fd801eab96b78713b59b30dd15743b5da026c9d276c1292c24fcec6c5ed9f48cfbd870ef9f6f689da52f33c268a3e3c118dbe4182
 Description: Nix AI - local assistant for NOX OS (Development)
  Chat assistant that runs only on this computer (llama.cpp server bound to
  127.0.0.1, ADR-007). No cloud and no shell. It may propose actions from a
@@ -406,17 +406,17 @@ Description: Nix AI - local assistant for NOX OS (Development)
 
 Package: nox-os-release
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: base-files (>= 14)
-Filename: pool/development/nox-os-release_1.0.1_all.deb
-Size: 45216
-MD5sum: aee8a31bea6ac67c8830eabeec5b0858
-SHA1: 6adab8fe0399aef9231a8cdce8e9d598d367eb8b
-SHA256: 26cd884e3dc870bdeea7de26cef0de744decd2a36ad9147a3b1f40b839c5b128
-SHA512: ff0a6535d6b78dad2ffb5d982a5b01ec593f63091e1350c0313087da85a0583c382b2fb56e5bc7d3121a9d6a9e17a7ebcefc12f451ed6567605f2315b97b0b67
+Filename: pool/development/nox-os-release_1.0.2_all.deb
+Size: 45212
+MD5sum: d7efcd368801a57ff460b55d71b92ab2
+SHA1: 7873bec768633e33034b61e99eda4ecb1eee8e88
+SHA256: 7a0719afbd140e264bf7231ebf975c9cf0221154c2f81e82bc3dcff040d29738
+SHA512: 3f8bc140017b5efaf2e23389d3d80267ab6489721266e3852ac3954d4fc9704d42316054fffdd52e17aa510c011da88912bab1e3acc1a1b1ab2f4314fb1d3ba0
 Description: NOX OS identification (Development)
  Installs /usr/lib/os-release identifying NOX OS while keeping the Ubuntu
  base visible (ID_LIKE, UBUNTU_CODENAME, BASE_* fields). The original Ubuntu
@@ -424,18 +424,18 @@ Description: NOX OS identification (Development)
 
 Package: nox-security-ui
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, util-linux, systemd, polkitd, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
 Recommends: ufw, update-notifier-common
-Filename: pool/development/nox-security-ui_1.0.1_all.deb
-Size: 10768
-MD5sum: de4c3948ce18621af12a691e1f681672
-SHA1: 952d1cbba9cfd304400ca3e90b61ab66be5ed519
-SHA256: 339c1fb697c396d8c325630593474c784e48e8925353dfb604514983306c93ab
-SHA512: 632aea27284365187afcdf4e8d4c71c1d5f47cba83bfbc94742dfe0e96af6de109ed59e2a7f00eb6de15bd1820d069f2b908328b7245696575803492e3d64bbf
+Filename: pool/development/nox-security-ui_1.0.2_all.deb
+Size: 11240
+MD5sum: bd19be3b5f86981f86944a27e9c5b7a4
+SHA1: e9af89edb0ef5b43f8fd0ff3b168b2f3e82b4ae6
+SHA256: c98114a98105d05163205d7d0ab9bdc5e05559c12d73f2129bd4fbcb5c7bfa50
+SHA512: e220c8de13a4075ed1bcea1ead9c3ce0afc504bd1e8df885c035dd9034bf1a89e1121366ffc192ef523151f8c43a4500e6b7198a26bc7fd3aa2d08417c77e6df
 Description: NOX security status (Development)
  Read-only checks for firewall, disk encryption, Secure Boot, pending updates
  and antivirus freshness. States: Healthy, Attention, Critical, Unknown, Stale.
@@ -445,17 +445,17 @@ Description: NOX security status (Development)
 
 Package: nox-support
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: utils
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/development/nox-support_1.0.1_all.deb
+Filename: pool/development/nox-support_1.0.2_all.deb
 Size: 7792
-MD5sum: bb69a05bd141e1a26b7d41e23f30d890
-SHA1: 5cf7c7b150879834fa9a3048d90b2497a9b3de4f
-SHA256: ae61d884a01d0672b6ff8f33c0f8cbe92cd6429c77d7cc78d8aca53f54c47693
-SHA512: ce0a7b8bba610c14aed88628a10b53c80f372148293d508e15ac51b766929e687f68005988d3d56bc91a7ee8cde38762d6d34aacf7c6cbeafdf3ce0d94a81fa9
+MD5sum: 8c7b79ed176eee7927324b27dc91751d
+SHA1: 3c2f248f48091dd77d727fa74eac49cfa5db9df3
+SHA256: 51c4e315af9bef00fe852bbc4bf7786a4cc1eaa18726354e2b5944ad45e552d3
+SHA512: ad5814a4971a3c8dea27604f80d3564c389ffde5f9369d8b1e38bb73a228483c6401bc9b8b5cf574382cfadb4aa7d7ce5325d54fd8604acc1580379ef9a43431
 Description: NOX Support: report a problem, contact the TNPD IT Department, legal notices
  "NOX Suport" lets the user write a problem report, see exactly what it
  contains (optional non-personal technical details) and copy, save or e-mail
@@ -465,18 +465,18 @@ Description: NOX Support: report a problem, contact the TNPD IT Department, lega
 
 Package: nox-theme
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: x11
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: gsettings-desktop-schemas, libglib2.0-bin, libgio-2.0-dev-bin, gnome-shell-ubuntu-extensions, gnome-shell-extension-user-theme, gnome-themes-extra, python3-gi
 Recommends: fonts-inter
-Filename: pool/development/nox-theme_1.0.1_all.deb
+Filename: pool/development/nox-theme_1.0.2_all.deb
 Size: 333032
-MD5sum: 8d370479b3133c0f688592c6abf0686a
-SHA1: 573197defb91d0fa7e5c07168c6c55cbe84c219f
-SHA256: 35514df799b016ddd276227e488d6f779ae519f7ea5e29883da943cc4e965700
-SHA512: adec462ddba51da9d61575afcfddf55b4967ced535d049bdfa7c21f4f5e5b6e7040e7fe92b37c5c95e72becf6cc7ac1ea6e5973b274ab1e3107702470efc1c72
+MD5sum: 8b1e85905c71fbf5567cc65e3742f4f3
+SHA1: 5a7bc4ca540707c798599879edffd572ae76ff82
+SHA256: 014e28c0ef046cd07d4878e07876b3731107a56b82519fcac7d406f12fa971cf
+SHA512: 016afd33223f7e1832bdb865d5e66ce5d26faa790caf6f493172a766530090f4e8ff66e6f7155390efde53fc3d474a9d40eb730270e58e31955d2403d3a45da4
 Description: NOX OS visual identity (Development)
  Desktop layout (dock at the bottom, window buttons on the left, transparent
  top bar), NOX logo (desktop, About and the GDM login screen), installed
@@ -485,18 +485,18 @@ Description: NOX OS visual identity (Development)
 
 Package: nox-tools
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, ubuntu-drivers-common, vsftpd, ufw
 Recommends: gnome-firmware
-Filename: pool/development/nox-tools_1.0.1_all.deb
-Size: 6344
-MD5sum: 5fb9e822c160214bda278b49c0b5a412
-SHA1: 414a15d614eb906f1073797a08909e37c2dd2ecd
-SHA256: e6077dbed8e3c7c58a68963b10aad0cb47fa2d4fba21c6bdafa2214a90fed965
-SHA512: 98eba042ca37ee34b6a9b8807121bd94cd99a39f2dd3b38ad1497823a954c314045513a2846fcda1ddebb0e52e6353cdd1542dc0fb4916fc222e2417afb063e8
+Filename: pool/development/nox-tools_1.0.2_all.deb
+Size: 6348
+MD5sum: 2a1ab0d4c8769027626852d6487f4cb1
+SHA1: dcc1854996c66e81ddcd6441f5b9efd4efaf3da0
+SHA256: 1b4fd06203e411bf8c1aaf12446456b7a00899500e366c388650c99c47193208
+SHA512: 903dcd0d5d5539a4f7f2da11b9512354ccccf5bee773f4f87914da230a4e1bc68f4299b24c3be47b9fa28a0ebcb380df2ad6a995d247c4db71cb5cd753c47027
 Description: NOX tools: drivers and receiving scans by FTP
  "Drivere NOX" shows devices that need extra drivers (graphics, Wi-Fi) and
  installs the recommended ones (administrator password), with shortcuts to
@@ -507,18 +507,18 @@ Description: NOX tools: drivers and receiving scans by FTP
 
 Package: nox-update-client
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, systemd
 Recommends: nox-archive-keyring
-Filename: pool/development/nox-update-client_1.0.1_all.deb
-Size: 3808
-MD5sum: 7eb632bddfb8386235d0fc0b217832b0
-SHA1: 742fb39808bbbf386ccd6461bf865ca8023a7668
-SHA256: 9abad367c0199abf363c177157c9affbd425e3cc37053381737199ff183a427a
-SHA512: 6e4c091418be3135f730d128564334e33f7601fb358e550df46e498143e6171535c322b090d2e359c0e583d881e4ff28f4e16b30cf7bfa6aa32a7776dd145b44
+Filename: pool/development/nox-update-client_1.0.2_all.deb
+Size: 4060
+MD5sum: 7a2c345c434ced31074890f5db56c658
+SHA1: 5f51bc8a3838ef034323b88925ab630168d5fa66
+SHA256: f0a78f924abcd1bb4110da16d7894643307ba93d7833d19cecc3aba9bb7afb1b
+SHA512: 5c21116d5fa4d6941a31d7e6c30ba8fe472b8abb318d352c372b5d56a50e26018defb5c4dfb9c99822171d0e61ace0cf39313907639944dd92d0a57cb7b73e60
 Description: NOX update trust check (Development)
  Read-only. Reports APT sources that disable signature verification
  (Critical), NOX sources without a dedicated keyring, the configured NOX
@@ -527,18 +527,18 @@ Description: NOX update trust check (Development)
 
 Package: nox-webapps
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: web
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: dconf-cli
 Recommends: nox-chrome-setup
-Filename: pool/development/nox-webapps_1.0.1_all.deb
-Size: 3136
-MD5sum: 85a8f9703ac93db2be11e8b5266f1940
-SHA1: 8c0dd95089885aa63bd56abd8a58cd1c615ee003
-SHA256: 693bf37b4f9e0ba09108e8a093d6c28c2f49ecd66794c5798f6a567aff49e246
-SHA512: d263cf9c7fa73a20f66f6d6c6c853546e743809638fcdb9c3d18a288f2ea4e19bc89b7e2571e9f0d02469bdf716c27cf0cc7a415cb1e2182f7966b9362386d90
+Filename: pool/development/nox-webapps_1.0.2_all.deb
+Size: 3132
+MD5sum: 5af3476bc2c4bf8ccaac7cc23d2c3346
+SHA1: fd7a7249a976f8faa6cc438ce89b6d51ceee8e0d
+SHA256: 795e9bf02c5010e3235ea5a08e05d90a604d354f768b29416da04777d00ad320
+SHA512: cd9680aab211fea96de629cf8977d2e75a17c604acf1dfc8112f8f1bf21e26de8ca3e766382acaa61608e3cb38983a94d1ccf9f7bc4f0c2a61695096f7f9c6e3
 Description: TNPD and online-office bookmarks for NOX OS browsers
  Browser bookmarks (not app-grid entries, owner 2026-11-30): a "THE NEW PAGAN DAWN"
  folder on the Google Chrome bookmarks bar with the TNPD websites and an "Office
@@ -551,18 +551,18 @@ Description: TNPD and online-office bookmarks for NOX OS browsers
 
 Package: nox-welcome
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: gnome
 Maintainer: NOX OS Project <noreply@nox-os.invalid>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
 Recommends: nox-security-ui, nox-support
-Filename: pool/development/nox-welcome_1.0.1_all.deb
-Size: 4056
-MD5sum: dfb16d568b36019b8fa47b9385a29fa4
-SHA1: dac9eedd2c39191277ed4a994fed0d5443a648ed
-SHA256: 8195a0d1aaab01299dc7171aeaa99b6ef67da4a386196263f18b0a8324f1a53e
-SHA512: aa567f57eaa3ab299ab62a511202db6a4c019d4b13742ae5939f737c00f828b4502030cbe9b0405f610be6928ae59c2dcbe482f51ebb88d8bc527c7ac1655167
+Filename: pool/development/nox-welcome_1.0.2_all.deb
+Size: 4052
+MD5sum: 04f21a7ff0fb5a83643a1d3abe27603d
+SHA1: a1d7bc4fc0c37ecd0ce32e2e2257052315987743
+SHA256: c77bdbbc9367e4d9ad646996f3f3f6f2e79b46fc5ef18931fa1c03f92f1ddc44
+SHA512: 7f4116f346cba3c3965246dfe0f96a5e32ac2f06c19618c9eddfdfd3df054302c8fc525f2b7c15115bb5415be8bd8b3e125a546b611e42218b26f91582e055fd
 Description: NOX OS welcome screen (Development)
  First-login window (Romanian/English) showing the edition, the privacy
  defaults and the current security status. Read-only; it can be reopened

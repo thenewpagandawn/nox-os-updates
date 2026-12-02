@@ -87,6 +87,18 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub">Toate versiunile publicate în depozitul semnat (<code>stable</code> și <code>development</code>). Calculatoarele NOX le primesc automat din Centrul de aplicații → Actualizări.</p>
+    <article class="rel" id="dvd-profile">
+      <h3>Profil de instalare DVD · în pregătire <span class="tag">planificat</span></h3>
+      <p class="date">Documentație tehnică · 3 decembrie 2026</p>
+      <ul>
+        <li><b>Două profile de imagine:</b> Full pentru USB, cu modelul local Nix AI inclus, și DVD, profil compact care păstrează sistemul de bază, clientul Nix AI și runtime-ul necesar, fără fișierele voluminoase ale modelului.</li>
+        <li><b>Instalarea modelului după configurare:</b> în profilul DVD, utilizatorul va putea porni aplicația „Install Nix AI model” după instalarea NOX. Descărcarea va necesita conexiune la internet și drepturi administrative explicite.</li>
+        <li><b>Verificare criptografică:</b> instalatorul descarcă fișierele modelului din surse fixate în manifest și verifică amprentele SHA-256 înainte de publicarea lor în directorul local al modelelor.</li>
+        <li><b>Limită pentru suport optic:</b> procesul de build impune o limită de 4.600.000.000 bytes pentru profilul DVD, pentru a păstra imaginea în ținta unui DVD-R standard.</li>
+        <li><b>Stare actuală:</b> profilul este în dezvoltare și nu reprezintă încă o imagine de instalare disponibilă. Publicarea va avea loc numai după un build reușit, verificarea dimensiunii, testarea pornirii UEFI și testarea instalării și a descărcării modelului.</li>
+        <li><b>Versiune:</b> această documentație nu modifică versiunea Stable 1.0.9 și nu reprezintă un release NOX OS separat.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.9">
       <h3>NOX OS 1.0.9 <span class="tag">ultima versiune</span></h3>
       <p class="date">2 decembrie 2026</p>

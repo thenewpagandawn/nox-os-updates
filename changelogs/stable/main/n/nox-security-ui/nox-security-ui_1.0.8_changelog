@@ -1,0 +1,85 @@
+nox-security-ui (1.0.8) stable; urgency=medium
+
+  * Notele de versiune ale fiecărui pachet sunt incluse și în sistem
+    (/usr/share/doc/<pachet>/changelog.Debian.gz).
+  * Toate noutățile NOX OS 1.0.8:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.8
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.7) stable; urgency=medium
+
+  * Centrul de securitate: actualizările care nu sunt de securitate (de
+    exemplu cele distribuite treptat, pe care Centrul de aplicații nu le oferă
+    încă) nu mai produc „Atenție”. Apar ca „actualizări opționale
+    disponibile”.
+  * Toate noutățile NOX OS 1.0.7:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.7
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.6) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.6.
+  * Toate noutățile NOX OS 1.0.6:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.6
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.5) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.5.
+  * Toate noutățile NOX OS 1.0.5:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.5
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.4) stable; urgency=medium
+
+  * Centrul de securitate: Secure Boot nu mai apare în listă (laptopurile HP
+    nu pornesc stick-ul NOX cu Secure Boot activ).
+  * „Folder personal criptat” arată motivul exact când criptarea nu s-a făcut:
+    peste 5 GB, spațiu insuficient, eroare sau folder aflat pe alt disc.
+  * „Semnături actualizate acum 0 h” devine „în ultima oră”.
+  * Toate noutățile NOX OS 1.0.4:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.4
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.3) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.3.
+  * Toate noutățile NOX OS 1.0.3:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.3
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.2) stable; urgency=medium
+
+  * Vârsta listelor de pachete se calculează după orice reîmprospătare
+    reușită.
+  * Starea criptării folderului personal se poate citi de Centrul de
+    securitate.
+  * Ore afișate mai clar („verificat chiar acum”) și sfat pentru Secure Boot.
+  * Toate noutățile NOX OS 1.0.2:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.2
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.1) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.1.
+  * Toate noutățile NOX OS 1.0.1:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.1
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-security-ui (1.0.0) stable; urgency=medium
+
+  * Prima versiune Stable a NOX OS, ediția Home: desktop în limba română, Nix
+    AI local, Centrul de securitate, Centrul de aplicații și actualizări
+    semnate.
+  * Toate noutățile NOX OS 1.0.0:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.0
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 01 Dec 2026 12:00:00 +0200

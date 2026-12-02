@@ -1,31 +1,31 @@
 Architectures: amd64 all
 Codename: development
 Components: main
-Date: Wed, 02 Dec 2026 19:10:28 +0000
+Date: Wed, 02 Dec 2026 19:20:51 +0000
 Label: NOX OS Development
 Origin: NOX OS
 Suite: development
 MD5Sum:
- 5f7b594183ec3fac8bfb8a235d691a1a              162 Release
- 885ce83bf88f1d4420d9bcebda2bc04f            28841 main/binary-all/Packages
- 6ce53bb6b29065202642759487035289            11024 main/binary-all/Packages.gz
- 885ce83bf88f1d4420d9bcebda2bc04f            28841 main/binary-amd64/Packages
- 6ce53bb6b29065202642759487035289            11024 main/binary-amd64/Packages.gz
+ 530a97d8d53316311504168f0d1a857c              162 Release
+ a098923048e090dedf613063acee34af            28841 main/binary-all/Packages
+ f886fa4da93cc03b478a0038174ab26b            11025 main/binary-all/Packages.gz
+ a098923048e090dedf613063acee34af            28841 main/binary-amd64/Packages
+ f886fa4da93cc03b478a0038174ab26b            11025 main/binary-amd64/Packages.gz
 SHA1:
- 1b959cc987c4376cfa2b6a2d19d1a6ce51e02c93              162 Release
- 6269aab8c71197c3226ef4baff076309b57e0807            28841 main/binary-all/Packages
- 0452e9494c5788fb8cac9cad72447afe24dc5736            11024 main/binary-all/Packages.gz
- 6269aab8c71197c3226ef4baff076309b57e0807            28841 main/binary-amd64/Packages
- 0452e9494c5788fb8cac9cad72447afe24dc5736            11024 main/binary-amd64/Packages.gz
+ 491d734998563c97b3ae8a8068263a5d73f1bf33              162 Release
+ 83d3dc60c2efe361a28bb94937883d254ba19532            28841 main/binary-all/Packages
+ 4c38957fe7aaad8ab4397ed2d8fb8cd6e08f9979            11025 main/binary-all/Packages.gz
+ 83d3dc60c2efe361a28bb94937883d254ba19532            28841 main/binary-amd64/Packages
+ 4c38957fe7aaad8ab4397ed2d8fb8cd6e08f9979            11025 main/binary-amd64/Packages.gz
 SHA256:
- 99eaf3e1d8eacd6a418b53c110483a41a3c55e29a1727579cb5cc329f60d75f0              162 Release
- 52a2ee285d91101412fa3361756ebedfa8cbe415d90b37139c07e1607d5ed30b            28841 main/binary-all/Packages
- 33047c5ca151aa3de10b2fcf624032dbfa750f7157d006e35a037b66b58a12d8            11024 main/binary-all/Packages.gz
- 52a2ee285d91101412fa3361756ebedfa8cbe415d90b37139c07e1607d5ed30b            28841 main/binary-amd64/Packages
- 33047c5ca151aa3de10b2fcf624032dbfa750f7157d006e35a037b66b58a12d8            11024 main/binary-amd64/Packages.gz
+ 41e1b3bb6ba7faedd2affa22b033e69ae198562e0061f6ad4b3916317eb34e5d              162 Release
+ bbe0eb17149aca8915e6be81699d15e4717567fe38830a61c48cb426c2ca9f21            28841 main/binary-all/Packages
+ f5b7eb16112fabb83b56907e04d5764710bf1567636634632592a1e64d60478c            11025 main/binary-all/Packages.gz
+ bbe0eb17149aca8915e6be81699d15e4717567fe38830a61c48cb426c2ca9f21            28841 main/binary-amd64/Packages
+ f5b7eb16112fabb83b56907e04d5764710bf1567636634632592a1e64d60478c            11025 main/binary-amd64/Packages.gz
 SHA512:
- 9757d5ef02d68b652058b3f5a64f4e0af9a943497565a2e46c42110cbac6147d515a63bffe81e57f072d9318de62227bdd3e769fa976101a11b9f329ded94dae              162 Release
- 706301e52f5e012bfec4aa2a7d096c4ebf9e283477a243d98677059636bb67999e2ab85206498504d0927e869006cd58562a2e0aaa31b42e38ec1b058dec5852            28841 main/binary-all/Packages
- dc7cf75ded30244ae8bf526d569b6cad7c5b102b55f63b25825d0ae7595d8dcb7fc62ae82ec192c97e60758b5c1402223fcf2b578160a99cdf3bfaf81a4bab18            11024 main/binary-all/Packages.gz
- 706301e52f5e012bfec4aa2a7d096c4ebf9e283477a243d98677059636bb67999e2ab85206498504d0927e869006cd58562a2e0aaa31b42e38ec1b058dec5852            28841 main/binary-amd64/Packages
- dc7cf75ded30244ae8bf526d569b6cad7c5b102b55f63b25825d0ae7595d8dcb7fc62ae82ec192c97e60758b5c1402223fcf2b578160a99cdf3bfaf81a4bab18            11024 main/binary-amd64/Packages.gz
+ 3e2ef4d342978bd08a5c3c745eab2dd80a451200fcf9e1487b2f232241b83278387c1aecd36b978f1045783ca7aa48aac44a782f311a6fdf87b1915085942f1e              162 Release
+ 0fda9e4afec08782f197c3ba253f3f32252cb2fa0cb836221847c4f94aa5a5c54e019357d89d53ace405867f3ee324ad1e6415135cfe263a21df6e168e109571            28841 main/binary-all/Packages
+ 097d7eab65d374b8efb8d163ac5c841c2e3a2df330dff981ff2c38a1c0880c0b6a9fe1d661ad5e9a84a9ebfdc33d90a011cf8ebbd4bd4035cd42a34e625e28d4            11025 main/binary-all/Packages.gz
+ 0fda9e4afec08782f197c3ba253f3f32252cb2fa0cb836221847c4f94aa5a5c54e019357d89d53ace405867f3ee324ad1e6415135cfe263a21df6e168e109571            28841 main/binary-amd64/Packages
+ 097d7eab65d374b8efb8d163ac5c841c2e3a2df330dff981ff2c38a1c0880c0b6a9fe1d661ad5e9a84a9ebfdc33d90a011cf8ebbd4bd4035cd42a34e625e28d4            11025 main/binary-amd64/Packages.gz

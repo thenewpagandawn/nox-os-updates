@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note de versiune — NOX OS</title>
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.7.">
+<link rel="icon" href="assets/nox-icon.png">
+<style>
+  :root{
+    --bg:#08071a; --bg2:#120d2e; --card:rgba(255,255,255,.045); --line:rgba(255,255,255,.09);
+    --text:#f3efe6; --muted:#b9b3c9; --gold:#e3b341; --red:#c8312f; --violet:#7c5cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--text);
+       background:radial-gradient(1200px 600px at 70% -10%,rgba(124,92,255,.28),transparent 60%),
+                  radial-gradient(900px 500px at -10% 30%,rgba(200,49,47,.16),transparent 60%),
+                  linear-gradient(180deg,var(--bg),var(--bg2));min-height:100vh;line-height:1.6}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  nav img{height:40px}
+  nav .links a{color:var(--muted);margin-left:26px;font-size:.95rem}
+  nav .links a:hover{color:var(--text);text-decoration:none}
+  .hero{text-align:center;padding:56px 0 30px}
+  .pill{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;
+        padding:6px 14px;font-size:.85rem;color:var(--muted);margin-bottom:22px}
+  .pill b{color:var(--gold)}
+  h1{font-size:clamp(2.3rem,5.5vw,4rem);line-height:1.1;font-weight:800;letter-spacing:-.02em}
+  h1 span{background:linear-gradient(90deg,var(--gold),#f08a4b,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{max-width:720px;margin:20px auto 0;color:var(--muted);font-size:1.15rem}
+  .cta{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:600;font-size:1rem}
+  .btn.primary{background:linear-gradient(90deg,var(--gold),#e8803f);color:#1a1205}
+  .btn.ghost{border:1px solid var(--line);color:var(--text);background:var(--card)}
+  .btn:hover{text-decoration:none;filter:brightness(1.08)}
+  .shot{margin:54px auto 0;max-width:1000px;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+        box-shadow:0 30px 90px rgba(0,0,0,.55),0 0 0 1px rgba(124,92,255,.15)}
+  .shot img{display:block;width:100%}
+  section{padding:84px 0 10px}
+  h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:750;letter-spacing:-.01em;text-align:center}
+  .sub{text-align:center;color:var(--muted);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card .ico{font-size:1.6rem}
+  .card h3{margin:10px 0 6px;font-size:1.1rem}
+  .card p{color:var(--muted);font-size:.97rem}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:40px}
+  figure{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  figure img{display:block;width:100%}
+  figcaption{padding:10px 14px;color:var(--muted);font-size:.9rem}
+  table{width:100%;border-collapse:collapse;margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600;font-size:.9rem}
+  tr:last-child td{border-bottom:0}
+  .ok{color:#5fd38a;font-weight:600}.soon{color:var(--muted)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:40px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;
+               border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--red));color:#160d05;font-weight:800;margin-bottom:10px}
+  .step p{color:var(--muted);font-size:.95rem}
+  code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85em;background:rgba(255,255,255,.07);
+       padding:2px 6px;border-radius:6px;word-break:break-all}
+  .box{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .box p+p{margin-top:8px}
+  footer{margin-top:90px;border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.88rem}
+  footer p+p{margin-top:8px}
+  @media (max-width:640px){nav .links{display:none}.hero{padding-top:30px}}
+  .rel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px;margin-top:22px}
+  .rel h3{font-size:1.25rem}
+  .rel .date{color:var(--muted);font-size:.9rem;margin:2px 0 10px}
+  .rel ul{padding-left:20px;color:var(--text)}
+  .rel li{margin:6px 0;color:var(--muted)}
+  .rel li b{color:var(--text)}
+  .tag{font-size:.75rem;vertical-align:middle;margin-left:8px;padding:3px 10px;border-radius:999px;
+        background:linear-gradient(90deg,var(--gold),#e8803f);color:#1a1205;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="./"><img src="assets/nox-logo.png" alt="NOX OS"></a>
+    <div class="links"><a href="./">Acasă</a><a href="./#obtine">Obține NOX</a><a href="./#actualizari">Actualizări</a></div>
+  </nav>
+  <section style="padding-top:30px">
+    <h2>Note de versiune</h2>
+    <p class="sub">Toate versiunile publicate în depozitul semnat (<code>stable</code> și <code>development</code>). Calculatoarele NOX le primesc automat din Centrul de aplicații → Actualizări.</p>
+    <article class="rel" id="v1.0.7">
+      <h3>NOX OS 1.0.7 <span class="tag">ultima versiune</span></h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li><b>Nix AI ține minte conversațiile.</b> Fiecare conversație se salvează automat pe calculator, în folderul personal criptat. O bară laterală o listează, cu căutare.</li>
+        <li><b>Gestionarea conversațiilor:</b> redenumire, ștergere (cu confirmare), ștergerea tuturor și export în Markdown, PDF, Word (.docx), ODT, HTML sau text.</li>
+        <li><b>Memoria lui Nix:</b> spune „ține minte că …” și Nix reține informația pentru toate conversațiile; „uită …” o șterge. Din meniu → „Memoria lui Nix” se vede tot ce e reținut și se poate șterge.</li>
+        <li><b>Nix creează fișiere:</b> documente (.docx, .odt, .pdf, .md, .txt), tabele (.csv), pagini (.html) și imagini simple (.svg, .png). Fișierul se salvează în Documente/Nix doar după un clic pe „Salvează”.</li>
+        <li><b>Centrul de securitate:</b> actualizările care nu sunt de securitate (de exemplu cele distribuite treptat, pe care Centrul de aplicații nu le oferă încă) nu mai produc „Atenție”. Apar ca „actualizări opționale disponibile”.</li>
+        <li>Corectat: tragerea unui fișier peste fereastra Nix pe versiunile noi de GTK.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.6">
+      <h3>NOX OS 1.0.6</h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li>Nix răspunde doar din informațiile pe care le are și nu mai inventează persoane, funcții sau date. Când nu știe, spune asta.</li>
+        <li>Prima întrebare așteaptă încărcarea cunoștințelor. Întrebările scurte de continuare („nu e adevărat”) se înțeleg în contextul celei anterioare.</li>
+        <li>Răspunsuri mai stabile (temperatură 0,3).</li>
+        <li>Comanda <code>nox-home-encryption status</code> funcționează direct din Terminal.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.5">
+      <h3>NOX OS 1.0.5</h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li>Sunet pe laptopurile cu procesor audio Intel SOF (de exemplu HP Elite x2): se instalează firmware-ul audio și profilele ALSA lipsă. După actualizare e nevoie de o repornire.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.4">
+      <h3>NOX OS 1.0.4</h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li>Centrul de securitate: Secure Boot nu mai apare în listă (laptopurile HP nu pornesc stick-ul NOX cu Secure Boot activ).</li>
+        <li>„Folder personal criptat” arată motivul exact când criptarea nu s-a făcut: peste 5 GB, spațiu insuficient, eroare sau folder aflat pe alt disc.</li>
+        <li>Departamentul Tehnic poate relua criptarea folderului personal (<code>nox-home-encryption retry</code>).</li>
+        <li>Ecranul cu parola discului: text în română, iar punctele parolei nu mai ies din câmp.</li>
+        <li>„Semnături actualizate acum 0 h” devine „în ultima oră”.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.3">
+      <h3>NOX OS 1.0.3</h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li>Nix AI cunoaște NOX și documentele publice TNPD și se sincronizează zilnic cu conținutul public al aplicațiilor TNPD: site, Monitorul Păgân Oficial, Oracolul, Editura Cosmogonica și PAGANETIC.</li>
+        <li>Comutator „Internet”, oprit implicit: căutare pe Wikipedia și DuckDuckGo și citirea linkurilor, cu sursele numerotate sub răspuns. Pe internet pleacă doar căutarea sau linkul.</li>
+        <li>Nix poate răspunde la întrebări despre calculator: versiune, memorie, disc, baterie.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.2">
+      <h3>NOX OS 1.0.2</h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li>Vârsta listelor de pachete se calculează după orice reîmprospătare reușită.</li>
+        <li>Starea criptării folderului personal se poate citi de Centrul de securitate.</li>
+        <li>Ore afișate mai clar („verificat chiar acum”) și sfat pentru Secure Boot.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.1">
+      <h3>NOX OS 1.0.1</h3>
+      <p class="date">2 decembrie 2026</p>
+      <ul>
+        <li>Disc criptat obligatoriu la instalare (LUKS).</li>
+        <li>Folderul personal al fiecărui utilizator se criptează și se deblochează doar la logare.</li>
+        <li>Autentificarea automată este dezactivată, iar cererile de parolă inutile au fost eliminate.</li>
+      </ul>
+    </article>
+    <article class="rel" id="v1.0.0">
+      <h3>NOX OS 1.0.0</h3>
+      <p class="date">1 decembrie 2026</p>
+      <ul>
+        <li>Prima versiune Stable a NOX OS, ediția Home: desktop în limba română, Nix AI local, Centrul de securitate, Centrul de aplicații și actualizări semnate.</li>
+      </ul>
+    </article>
+  </section>
+  <footer>
+    <p>© THE NEW PAGAN DAWN · Departamentul Tehnic · <a href="mailto:tehnic@thenewpagandawn.eu">tehnic@thenewpagandawn.eu</a></p>
+  </footer>
+</div>
+</body>
+</html>

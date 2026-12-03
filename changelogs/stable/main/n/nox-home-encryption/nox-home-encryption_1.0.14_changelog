@@ -1,0 +1,148 @@
+nox-home-encryption (1.0.14) stable; urgency=medium
+
+  * Corectat: folderul personal rămânea criptat după logare (foldere cu nume
+    ciudate). Folderul are două chei, cea de logare și cea de recuperare, iar
+    NOX nu spunea care să fie folosită, așa că deblocarea era refuzată. Acum
+    se folosește explicit cheia de logare.
+  * Toate noutățile NOX OS 1.0.14:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.14
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.13) stable; urgency=medium
+
+  * Folderul personal se deschide la logare și se criptează la deconectare:
+    NOX îl deblochează cu parola contului înainte de pornirea desktopului,
+    deci nu mai apar foldere cu nume ciudate. Îl blochează la loc după ce
+    ultima sesiune s-a închis complet.
+  * Criptarea la prima logare revine: un folder personal încă necriptat se
+    criptează automat la următoarea logare (fără altă sesiune deschisă), cu
+    copie verificată și revenire la eroare.
+  * Toate noutățile NOX OS 1.0.13:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.13
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.12) stable; urgency=medium
+
+  * Integrare fscrypt revizuită: autentificarea, deblocarea la logare,
+    blocarea la deconectare și schimbarea parolei sunt delegate profilului PAM
+    upstream libpam-fscrypt.
+  * Protecția datelor Home: NOX nu mai încearcă să migreze automat folderele
+    personale în timpul autentificării. Datele și politicile fscrypt existente
+    nu sunt recreate sau mutate de această actualizare. Migrarea asistată a
+    folderelor necriptate va fi disponibilă separat, după implementare și
+    validare.
+  * Toate noutățile NOX OS 1.0.12:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.12
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.11) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.11.
+  * Toate noutățile NOX OS 1.0.11:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.11
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.10) stable; urgency=medium
+
+  * Corectare integrare PAM pentru criptarea folderului personal: profilele
+    fscrypt și nox-home-encryption sunt activate separat la configurarea
+    pachetului, astfel încât hook-urile de deblocare fscrypt să fie instalate
+    explicit.
+  * Toate noutățile NOX OS 1.0.10:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.10
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.9) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.9.
+  * Toate noutățile NOX OS 1.0.9:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.9
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.8) stable; urgency=medium
+
+  * Notele de versiune ale fiecărui pachet sunt incluse și în sistem
+    (/usr/share/doc/<pachet>/changelog.Debian.gz).
+  * Toate noutățile NOX OS 1.0.8:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.8
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.7) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.7.
+  * Toate noutățile NOX OS 1.0.7:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.7
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.6) stable; urgency=medium
+
+  * Comanda nox-home-encryption status funcționează direct din Terminal.
+  * Toate noutățile NOX OS 1.0.6:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.6
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.5) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.5.
+  * Toate noutățile NOX OS 1.0.5:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.5
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.4) stable; urgency=medium
+
+  * „Folder personal criptat” arată motivul exact când criptarea nu s-a făcut:
+    peste 5 GB, spațiu insuficient, eroare sau folder aflat pe alt disc.
+  * Departamentul Tehnic poate relua criptarea folderului personal
+    (nox-home-encryption retry).
+  * Toate noutățile NOX OS 1.0.4:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.4
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.3) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.3.
+  * Toate noutățile NOX OS 1.0.3:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.3
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.2) stable; urgency=medium
+
+  * Starea criptării folderului personal se poate citi de Centrul de
+    securitate.
+  * Toate noutățile NOX OS 1.0.2:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.2
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.1) stable; urgency=medium
+
+  * Folderul personal al fiecărui utilizator se criptează și se deblochează
+    doar la logare.
+  * Autentificarea automată este dezactivată, iar cererile de parolă inutile
+    au fost eliminate.
+  * Toate noutățile NOX OS 1.0.1:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.1
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-home-encryption (1.0.0) stable; urgency=medium
+
+  * Prima versiune Stable a NOX OS, ediția Home: desktop în limba română, Nix
+    AI local, Centrul de securitate, Centrul de aplicații și actualizări
+    semnate.
+  * Toate noutățile NOX OS 1.0.0:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.0
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 01 Dec 2026 12:00:00 +0200

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.13.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.14.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -87,8 +87,16 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.14">
+      <h3>NOX OS 1.0.14 <span class="tag">ultima versiune</span></h3>
+      <p class="date">3 decembrie 2026</p>
+      <ul>
+        <li><b>Corectat: folderul personal rămânea criptat după logare</b> (foldere cu nume ciudate). Folderul are două chei, cea de logare și cea de recuperare, iar NOX nu spunea care să fie folosită, așa că deblocarea era refuzată. Acum se folosește explicit cheia de logare.</li>
+        <li><b>Centrul de securitate</b> arată „Critic” dacă folderul personal criptat nu s-a putut deschide la logare, împreună cu motivul.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.13">
-      <h3>NOX OS 1.0.13 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.13</h3>
       <p class="date">3 decembrie 2026</p>
       <ul>
         <li><b>Folderul personal se deschide la logare și se criptează la deconectare:</b> NOX îl deblochează cu parola contului înainte de pornirea desktopului, deci nu mai apar foldere cu nume ciudate. Îl blochează la loc după ce ultima sesiune s-a închis complet.</li>

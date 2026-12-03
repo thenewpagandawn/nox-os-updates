@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.11.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.12.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -87,8 +87,16 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.12">
+      <h3>NOX OS 1.0.12 <span class="tag">ultima versiune</span></h3>
+      <p class="date">3 decembrie 2026</p>
+      <ul>
+        <li><b>Integrare fscrypt revizuită:</b> autentificarea, deblocarea la logare, blocarea la deconectare și schimbarea parolei sunt delegate profilului PAM upstream <code>libpam-fscrypt</code>.</li>
+        <li><b>Protecția datelor Home:</b> NOX nu mai încearcă să migreze automat folderele personale în timpul autentificării. Datele și politicile fscrypt existente nu sunt recreate sau mutate de această actualizare. Migrarea asistată a folderelor necriptate va fi disponibilă separat, după implementare și validare.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.11">
-      <h3>NOX OS 1.0.11 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.11</h3>
       <p class="date">3 decembrie 2026</p>
       <ul>
         <li><b>Diagnostic grafic pentru criptarea folderului personal:</b> aplicația „Diagnostic criptare folder personal NOX” verifică în mod read-only pachetul, fscrypt, integrarea PAM și starea directoarelor. Raportul poate fi salvat pe Desktop. Nu deblochează și nu modifică fișiere.</li>

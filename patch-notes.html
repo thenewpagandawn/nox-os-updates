@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.15.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.16.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -61,6 +61,8 @@
   .step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;
                border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--red));color:#160d05;font-weight:800;margin-bottom:10px}
   .step p{color:var(--muted);font-size:.95rem}
+  .formats .step:before{content:none}
+  .formats .step p{margin:6px 0}
   code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85em;background:rgba(255,255,255,.07);
        padding:2px 6px;border-radius:6px;word-break:break-all}
   .box{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
@@ -87,8 +89,17 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.16">
+      <h3>NOX OS 1.0.16 <span class="tag">ultima versiune</span></h3>
+      <p class="date">3 decembrie 2026</p>
+      <ul>
+        <li><b>Două formate de instalare:</b> imaginea completă pentru <b>stick USB</b> de minimum 8 GB (cu modelul Nix AI inclus) și o imagine compactă pentru <b>DVD</b> de 4,7 GB (sub 4,6 GB, fără modelul Nix AI).</li>
+        <li><b>Modelul Nix AI se instalează automat după o instalare de pe DVD:</b> când calculatorul are internet, aproximativ 3 GB se descarcă din sursa oficială, se verifică cu SHA-256 și se instalează fără nicio comandă. O descărcare întreruptă se reia de unde a rămas.</li>
+        <li><b>Nix AI arată progresul descărcării</b> modelului și pornește singur când acesta e gata.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.15">
-      <h3>NOX OS 1.0.15 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.15</h3>
       <p class="date">3 decembrie 2026</p>
       <ul>
         <li><b>Folderul personal se deschide și când cheia de logare nu funcționează:</b> după ce parola contului e acceptată, NOX folosește cheia de recuperare păstrată pe discul criptat. Apoi leagă din nou cheia de logare la parola curentă, ca următoarea logare să meargă normal.</li>

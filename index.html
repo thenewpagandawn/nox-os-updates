@@ -64,6 +64,8 @@
   .step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;
                border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--red));color:#160d05;font-weight:800;margin-bottom:10px}
   .step p{color:var(--muted);font-size:.95rem}
+  .formats .step:before{content:none}
+  .formats .step p{margin:6px 0}
   code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85em;background:rgba(255,255,255,.07);
        padding:2px 6px;border-radius:6px;word-break:break-all}
   .box{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
@@ -133,15 +135,26 @@
 
   <section id="obtine">
     <h2>Obține NOX OS</h2>
-    <p class="sub">NOX OS se distribuie membrilor și echipei THE NEW PAGAN DAWN.</p>
+    <p class="sub">NOX OS se distribuie membrilor și echipei THE NEW PAGAN DAWN, în două formate de instalare ale aceleiași versiuni.</p>
+    <div class="steps formats">
+      <div class="step"><h3>💾 Stick USB — imagine completă</h3>
+        <p><b>Pentru:</b> stick de minimum 8 GB (recomandat 16 GB). Imagine de aproximativ 5,4 GB.</p>
+        <p><b>Conține:</b> tot sistemul NOX și modelul Nix AI (Qwen3-VL-4B, aproximativ 3 GB). Nix funcționează imediat după instalare, chiar fără internet.</p>
+        <p><b>Scriere:</b> Rufus, în modul imagine DD, sau GNOME Disks / Ventoy.</p></div>
+      <div class="step"><h3>📀 DVD — imagine compactă</h3>
+        <p><b>Pentru:</b> un DVD-R / DVD+R obișnuit de 4,7 GB. Imaginea are sub 4,6 GB.</p>
+        <p><b>Conține:</b> tot sistemul NOX, inclusiv Nix AI, fără modelul de aproximativ 3 GB.</p>
+        <p><b>După instalare:</b> când calculatorul are internet, modelul se descarcă automat, se verifică (SHA-256) și Nix pornește singur. Calculatorul se poate folosi normal între timp.</p></div>
+    </div>
     <div class="steps">
-      <div class="step"><h3>Cere imaginea</h3><p>Scrie Departamentului Tehnic la <a href="mailto:tehnic@thenewpagandawn.eu">tehnic@thenewpagandawn.eu</a>. Primești imaginea de instalare și o licență NOX.</p></div>
-      <div class="step"><h3>Verific-o</h3><p>Compară suma SHA-256 a fișierului cu cea primită odată cu imaginea.</p></div>
-      <div class="step"><h3>Fă un stick</h3><p>Scrie imaginea pe un stick de cel puțin 8 GB, cu Rufus în modul imagine DD.</p></div>
-      <div class="step"><h3>Instalează</h3><p>Pornește de pe stick în modul UEFI, alege criptarea discului și creează-ți contul.</p></div>
+      <div class="step"><h3>Cere imaginea</h3><p>Scrie Departamentului Tehnic la <a href="mailto:tehnic@thenewpagandawn.eu">tehnic@thenewpagandawn.eu</a> și spune ce format vrei, stick sau DVD. Primești imaginea și o licență NOX.</p></div>
+      <div class="step"><h3>Verific-o</h3><p>Imaginea vine în părți de aproximativ 1,9 GB. Unește-le într-un singur fișier .iso și compară suma SHA-256 cu cea primită.</p></div>
+      <div class="step"><h3>Scrie-o</h3><p>Pe stick cu Rufus (mod DD) sau pe DVD cu „Ardere imagine disc” din Windows ori Brasero. Bifează verificarea după scriere.</p></div>
+      <div class="step"><h3>Instalează</h3><p>Pornește de pe stick sau DVD în modul UEFI (pe HP: F9). Discul se criptează obligatoriu; apoi îți creezi contul.</p></div>
     </div>
     <div class="box">
-      <p><b>Cerințe:</b> procesor x86-64 cu minimum 2 nuclee, 8 GB RAM și 40 GB spațiu, firmware UEFI. Recomandat: 4 nuclee, 16 GB RAM (și pentru Nix AI) și SSD.</p>
+      <p><b>Cerințe:</b> procesor x86-64 cu minimum 2 nuclee, 8 GB RAM și 40 GB spațiu, firmware UEFI. Recomandat: 4 nuclee, 16 GB RAM (și pentru Nix AI) și SSD. Pentru imaginea DVD: unitate DVD și, după instalare, internet pentru modelul Nix AI.</p>
+      <p><b>Ambele formate</b> instalează aceeași versiune NOX OS. Actualizările ulterioare vin la fel pentru toți, din Centrul de aplicații.</p>
     </div>
   </section>
 

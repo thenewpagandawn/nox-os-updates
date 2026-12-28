@@ -5,38 +5,38 @@ Architectures: amd64 all
 Codename: stable
 Components: main
 Changelogs: https://thenewpagandawn.github.io/nox-os-updates/changelogs/stable/@CHANGEPATH@_changelog
-Date: Mon, 28 Dec 2026 03:40:33 +0000
+Date: Mon, 28 Dec 2026 08:29:38 +0000
 Label: NOX OS Stable
 Origin: NOX OS
 Suite: stable
 MD5Sum:
- 276b7c76b8ff41763b35c6c5e7bc2509              147 Release
- 5d9e4332b1af21d7eaa06814aecf89e3            31245 main/binary-all/Packages
- 99990c7dd5c8cdabdd21378efec28336            12031 main/binary-all/Packages.gz
- 5d9e4332b1af21d7eaa06814aecf89e3            31245 main/binary-amd64/Packages
- 99990c7dd5c8cdabdd21378efec28336            12031 main/binary-amd64/Packages.gz
+ 74c78b1eb569937a43f6091534dccb54              147 Release
+ ff43c645b1e364d29f6ab92090244484            31245 main/binary-all/Packages
+ e803b4afb3cd654f1ac0390f39991dbf            12023 main/binary-all/Packages.gz
+ ff43c645b1e364d29f6ab92090244484            31245 main/binary-amd64/Packages
+ e803b4afb3cd654f1ac0390f39991dbf            12023 main/binary-amd64/Packages.gz
 SHA1:
- 838883ceedc73e2e86dc46b71b989eda55026b5c              147 Release
- 20c47baf20471a762c612b37d2421f75a0e5736e            31245 main/binary-all/Packages
- 194945b39bdf9100c5ca1f459edefd3dbf972580            12031 main/binary-all/Packages.gz
- 20c47baf20471a762c612b37d2421f75a0e5736e            31245 main/binary-amd64/Packages
- 194945b39bdf9100c5ca1f459edefd3dbf972580            12031 main/binary-amd64/Packages.gz
+ 4a3f6ef753ba28156420ab1b29d1d63626564d9a              147 Release
+ a4ed4b65c0237dccd9253347c4f5613ad0fac6b7            31245 main/binary-all/Packages
+ a18d8fcdf07e6624b84392a50e262cccc6580098            12023 main/binary-all/Packages.gz
+ a4ed4b65c0237dccd9253347c4f5613ad0fac6b7            31245 main/binary-amd64/Packages
+ a18d8fcdf07e6624b84392a50e262cccc6580098            12023 main/binary-amd64/Packages.gz
 SHA256:
- 579c54ed949a5807ddea285dbeeaa4e6911e28b8c8916a5f49d7b168e68f8795              147 Release
- 1fbcbdfbba4958e4ba95587215cb69ff0a7f82d7d4a68805530884135f8980d1            31245 main/binary-all/Packages
- 788f2410b0e8e2d90742623169186a902b0d46a87de67e2b7ce350955f4765e6            12031 main/binary-all/Packages.gz
- 1fbcbdfbba4958e4ba95587215cb69ff0a7f82d7d4a68805530884135f8980d1            31245 main/binary-amd64/Packages
- 788f2410b0e8e2d90742623169186a902b0d46a87de67e2b7ce350955f4765e6            12031 main/binary-amd64/Packages.gz
+ 5e18b4ee6a42905ce330ec627c64bf0b1d2acbb133f538adfbd72602a425cfd8              147 Release
+ 5660b84dac9a239cebdebd58abfb225e6048785456a754470dbb4726a9c06307            31245 main/binary-all/Packages
+ 07aa4e740b6f1cda43d9251185d1b7a7007c3f8f37a4aa0bdb79b0c769190a42            12023 main/binary-all/Packages.gz
+ 5660b84dac9a239cebdebd58abfb225e6048785456a754470dbb4726a9c06307            31245 main/binary-amd64/Packages
+ 07aa4e740b6f1cda43d9251185d1b7a7007c3f8f37a4aa0bdb79b0c769190a42            12023 main/binary-amd64/Packages.gz
 SHA512:
- 0e26401d2ebcc8698e2e890af4301afa1bfbed35ef0232c082ec88840f3e21226bb809cf33c6a8eeca40776b04a7dafce9a1e9bdf60af1639d55688666765c29              147 Release
- b90cbaaf74a86c976f87aeb1dd1c9ca9206c7a130f228084f27912c3f62f2017a2026be7b0f2bfe8002ae9ef5870567b50a3e00c0affdcb39279c2e892e998ee            31245 main/binary-all/Packages
- e69e062358298e56985ca08e62922606da5b13d8724361ea92fc7815a3cc8476f116a2dd67d24f5212837e09610baf6efa77af2359a46cfb1c13a3d5f421b5a6            12031 main/binary-all/Packages.gz
- b90cbaaf74a86c976f87aeb1dd1c9ca9206c7a130f228084f27912c3f62f2017a2026be7b0f2bfe8002ae9ef5870567b50a3e00c0affdcb39279c2e892e998ee            31245 main/binary-amd64/Packages
- e69e062358298e56985ca08e62922606da5b13d8724361ea92fc7815a3cc8476f116a2dd67d24f5212837e09610baf6efa77af2359a46cfb1c13a3d5f421b5a6            12031 main/binary-amd64/Packages.gz
+ ecaa31fa31b4af2b89310d337e47adb2edd650406b2df197fd89bd62ebb0fc352917ab7e56a3601ba7853b532714be1a870e564b510cff6ad4e521ffd96d2b9c              147 Release
+ b39b212e3b223e070b30421c25463cf02fa16f5f9754b066a7b4f8bd139c135085859729cf393d3052128bbf34317c3ad6adef1c45edbf6ba494fc0985476034            31245 main/binary-all/Packages
+ 7a250f31dd964ed1e8dbc381d57cf0d397d859776ba0f818e383a9dcf568a06e4e7424a6878403a016be6f29cd2a8afc37ce8d65b15653acbbe4df083dd23c2e            12023 main/binary-all/Packages.gz
+ b39b212e3b223e070b30421c25463cf02fa16f5f9754b066a7b4f8bd139c135085859729cf393d3052128bbf34317c3ad6adef1c45edbf6ba494fc0985476034            31245 main/binary-amd64/Packages
+ 7a250f31dd964ed1e8dbc381d57cf0d397d859776ba0f818e383a9dcf568a06e4e7424a6878403a016be6f29cd2a8afc37ce8d65b15653acbbe4df083dd23c2e            12023 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRYAq0gqNyIgiTi5hGkW2mCMwW99gUCazHaMgAKCRCkW2mCMwW9
-9v+eAP98GxoLrmBJeCF/vhtP/oxWBQeJS4qQsl5RZidXQapT4gD/dJG2wkeeD7nO
-BwtGLkMiwvIWbeZP4lrxAasZg3GZZwM=
-=Lldf
+iHUEARYKAB0WIQRYAq0gqNyIgiTi5hGkW2mCMwW99gUCazId8gAKCRCkW2mCMwW9
+9gG4AP9qr5N+9Ft/x2Xlwp6l1qAfrYOE6oJHCxIYybxBhdKAGAD9HjcGl1a5cp9d
+lOsANX9LPC5sARYnBjENpzfHgQ9FswQ=
+=jYmo
 -----END PGP SIGNATURE-----

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.16.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.17.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -89,8 +89,18 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.17">
+      <h3>NOX OS 1.0.17 <span class="tag">ultima versiune</span></h3>
+      <p class="date">28 decembrie 2026</p>
+      <ul>
+        <li><b>Semnătura electronică pe token USB este configurată automat:</b> tokenurile SafeNet (DigiSign și alți furnizori) funcționează în Google Chrome, inclusiv pe portalul ANAF, și în Okular, pentru semnarea PDF-urilor, fără comenzi în terminal.</li>
+        <li><b>Driverul SafeNet 10.9.4723 se instalează singur</b> când calculatorul are internet: aproximativ 90 MB, descărcați de la DigiCert și verificați cu SHA-256. O versiune mai veche este înlocuită, una mai nouă rămâne neatinsă.</li>
+        <li><b>Okular este inclus</b> în toate edițiile NOX.</li>
+        <li><b>Comanda <code>nox-esign</code></b> arată ce funcționează și ce lipsește: driverul, tokenul, Chrome și Okular. Nu cere niciodată PIN-ul.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.16">
-      <h3>NOX OS 1.0.16 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.16</h3>
       <p class="date">3 decembrie 2026</p>
       <ul>
         <li><b>Două formate de instalare:</b> imaginea completă pentru <b>stick USB</b> de minimum 8 GB (cu modelul Nix AI inclus) și o imagine compactă pentru <b>DVD</b> de 4,7 GB (sub 4,6 GB, fără modelul Nix AI).</li>

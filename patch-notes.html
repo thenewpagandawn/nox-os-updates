@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.26.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.27.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -99,8 +99,15 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.27">
+      <h3>NOX OS 1.0.27 <span class="tag">ultima versiune</span></h3>
+      <p class="date">29 decembrie 2026</p>
+      <ul>
+        <li><b>Agentul se instalează singur la acceptarea termenilor.</b> O actualizare obișnuită (apt upgrade) nu instalează pachete noi, așa că stațiile mai vechi nu primeau niciodată agentul <code>nox-mdm</code> și nu se puteau înrola. Acum, la acceptarea termenilor, dacă agentul lipsește, este instalat automat (<code>nox-mdm</code> + <code>nox-lockscreen-support</code>) și pornit, apoi stația se înrolează în NOX Control.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.26">
-      <h3>NOX OS 1.0.26 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.26</h3>
       <p class="date">29 decembrie 2026</p>
       <ul>
         <li><b>Reparat definitiv bucla la termeni.</b> Decizia de acceptare se salvează acum în același loc din care ecranul citește deja licența (<code>/var/lib/nox</code>), așa că este văzută sigur, indiferent de permisiuni. După Accept, ecranul se închide și nu mai revine.</li>

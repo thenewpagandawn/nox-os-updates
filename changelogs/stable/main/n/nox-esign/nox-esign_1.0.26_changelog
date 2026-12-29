@@ -1,0 +1,230 @@
+nox-esign (1.0.26) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.26.
+  * Toate noutățile NOX OS 1.0.26:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.26
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.25) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.25.
+  * Toate noutățile NOX OS 1.0.25:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.25
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.24) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.24.
+  * Toate noutățile NOX OS 1.0.24:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.24
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.23) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.23.
+  * Toate noutățile NOX OS 1.0.23:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.23
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.22) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.22.
+  * Toate noutățile NOX OS 1.0.22:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.22
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.21) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.21.
+  * Toate noutățile NOX OS 1.0.21:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.21
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.20) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.20.
+  * Toate noutățile NOX OS 1.0.20:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.20
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.19) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.19.
+  * Toate noutățile NOX OS 1.0.19:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.19
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Mon, 28 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.18) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.18.
+  * Toate noutățile NOX OS 1.0.18:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.18
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Mon, 28 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.17) stable; urgency=medium
+
+  * Semnătura electronică pe token USB este configurată automat: tokenurile
+    SafeNet (DigiSign și alți furnizori) funcționează în Google Chrome,
+    inclusiv pe portalul ANAF, și în Okular, pentru semnarea PDF-urilor, fără
+    comenzi în terminal.
+  * Driverul SafeNet 10.9.4723 se instalează singur când calculatorul are
+    internet: aproximativ 90 MB, descărcați de la DigiCert și verificați cu
+    SHA-256. O versiune mai veche este înlocuită, una mai nouă rămâne
+    neatinsă.
+  * Okular este inclus în toate edițiile NOX.
+  * Comanda nox-esign arată ce funcționează și ce lipsește: driverul, tokenul,
+    Chrome și Okular. Nu cere niciodată PIN-ul.
+  * Toate noutățile NOX OS 1.0.17:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.17
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Mon, 28 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.16) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.16.
+  * Toate noutățile NOX OS 1.0.16:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.16
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.15) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.15.
+  * Toate noutățile NOX OS 1.0.15:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.15
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.14) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.14.
+  * Toate noutățile NOX OS 1.0.14:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.14
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.13) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.13.
+  * Toate noutățile NOX OS 1.0.13:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.13
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.12) stable; urgency=medium
+
+  * Integrare fscrypt revizuită: autentificarea, deblocarea la logare,
+    blocarea la deconectare și schimbarea parolei sunt delegate profilului PAM
+    upstream libpam-fscrypt.
+  * Toate noutățile NOX OS 1.0.12:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.12
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.11) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.11.
+  * Toate noutățile NOX OS 1.0.11:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.11
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.10) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.10.
+  * Toate noutățile NOX OS 1.0.10:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.10
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.9) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.9.
+  * Toate noutățile NOX OS 1.0.9:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.9
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.8) stable; urgency=medium
+
+  * Notele de versiune ale fiecărui pachet sunt incluse și în sistem
+    (/usr/share/doc/<pachet>/changelog.Debian.gz).
+  * Toate noutățile NOX OS 1.0.8:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.8
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.7) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.7.
+  * Toate noutățile NOX OS 1.0.7:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.7
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.6) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.6.
+  * Toate noutățile NOX OS 1.0.6:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.6
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.5) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.5.
+  * Toate noutățile NOX OS 1.0.5:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.5
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.4) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.4.
+  * Toate noutățile NOX OS 1.0.4:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.4
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.3) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.3.
+  * Toate noutățile NOX OS 1.0.3:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.3
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.2) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.2.
+  * Toate noutățile NOX OS 1.0.2:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.2
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.1) stable; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.1.
+  * Toate noutățile NOX OS 1.0.1:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.1
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-esign (1.0.0) stable; urgency=medium
+
+  * Prima versiune Stable a NOX OS, ediția Home: desktop în limba română, Nix
+    AI local, Centrul de securitate, Centrul de aplicații și actualizări
+    semnate.
+  * Toate noutățile NOX OS 1.0.0:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.0
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 01 Dec 2026 12:00:00 +0200

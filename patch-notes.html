@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.25.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.26.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -99,8 +99,18 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.26">
+      <h3>NOX OS 1.0.26 <span class="tag">ultima versiune</span></h3>
+      <p class="date">29 decembrie 2026</p>
+      <ul>
+        <li><b>Reparat definitiv bucla la termeni.</b> Decizia de acceptare se salvează acum în același loc din care ecranul citește deja licența (<code>/var/lib/nox</code>), așa că este văzută sigur, indiferent de permisiuni. După Accept, ecranul se închide și nu mai revine.</li>
+        <li><b>NOX Suport este acum un chat real.</b> În loc de „trimit și aștept notificare", NOX Suport deschide o fereastră de conversație: vezi tot firul cu IT (în ambele sensuri), scrii, atașezi fișiere, ceri resetarea parolei, iar răspunsurile apar în aceeași fereastră, care se reîmprospătează singură. Agentul oglindește conversația local, iar mesajele tale (cu fișiere) sunt predate la următoarea verificare.</li>
+        <li><b>NOX Suport pe ecranul de blocare și la login.</b> O extensie GNOME adaugă butonul NOX Suport pe ecranul de blocare (cerere de resetare sau contact IT cu un clic) și un mesaj de contact IT pe ecranul de login. Eșuează în siguranță și nu afectează logarea.</li>
+        <li><b>Răspuns mai prompt:</b> stațiile verifică NOX Control la ~60s (de la ~180s), pentru ca mesajele de chat să ajungă repede.</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.25">
-      <h3>NOX OS 1.0.25 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.25</h3>
       <p class="date">29 decembrie 2026</p>
       <ul>
         <li><b>Înrolare automată pe baza licenței:</b> după acceptarea termenilor, stația licențiată se înrolează singură în NOX Control, folosind amprenta licenței verificată față de lista de licențe — fără secret de configurat.</li>

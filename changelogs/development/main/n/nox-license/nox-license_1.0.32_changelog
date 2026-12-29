@@ -1,0 +1,303 @@
+nox-license (1.0.32) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.32.
+  * Toate noutățile NOX OS 1.0.32:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.32
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.31) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.31.
+  * Toate noutățile NOX OS 1.0.31:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.31
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.30) development; urgency=medium
+
+  * Chat NOX Suport pe stație, refăcut: bule de conversație lizibile, mesajul
+    trimis apare imediat (nu mai pare că „apare doar când scrii"), buton de
+    export al conversației, și livrare instantanee — la trimitere agentul este
+    trezit pe loc (nu mai așteaptă intervalul).
+  * Toate noutățile NOX OS 1.0.30:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.30
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.29) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.29.
+  * Toate noutățile NOX OS 1.0.29:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.29
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.28) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.28.
+  * Toate noutățile NOX OS 1.0.28:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.28
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.27) development; urgency=medium
+
+  * Agentul se instalează singur la acceptarea termenilor. O actualizare
+    obișnuită (apt upgrade) nu instalează pachete noi, așa că stațiile mai
+    vechi nu primeau niciodată agentul nox-mdm și nu se puteau înrola. Acum,
+    la acceptarea termenilor, dacă agentul lipsește, este instalat automat
+    (nox-mdm + nox-lockscreen-support) și pornit, apoi stația se înrolează în
+    NOX Control.
+  * Toate noutățile NOX OS 1.0.27:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.27
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.26) development; urgency=medium
+
+  * Reparat definitiv bucla la termeni. Decizia de acceptare se salvează acum
+    în același loc din care ecranul citește deja licența (/var/lib/nox), așa
+    că este văzută sigur, indiferent de permisiuni. După Accept, ecranul se
+    închide și nu mai revine.
+  * NOX Suport este acum un chat real. În loc de „trimit și aștept
+    notificare", NOX Suport deschide o fereastră de conversație: vezi tot
+    firul cu IT (în ambele sensuri), scrii, atașezi fișiere, ceri resetarea
+    parolei, iar răspunsurile apar în aceeași fereastră, care se
+    reîmprospătează singură. Agentul oglindește conversația local, iar
+    mesajele tale (cu fișiere) sunt predate la următoarea verificare.
+  * Toate noutățile NOX OS 1.0.26:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.26
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.25) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.25.
+  * Toate noutățile NOX OS 1.0.25:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.25
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.24) development; urgency=medium
+
+  * Reparat: bucla la acceptarea termenilor. Decizia de acceptare se salva
+    într-un loc pe care ecranul de activare nu-l putea citi, așa că termenii
+    reapăreau la nesfârșit după Accept. Acum se salvează corect și ecranul se
+    închide după acceptare.
+  * Toate noutățile NOX OS 1.0.24:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.24
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.23) development; urgency=medium
+
+  * Ecranul de termeni apare automat la logare: contractul de licență și EULA
+    se afișează singure la prima conectare după actualizare (și rămân până la
+    o alegere), fără să mai deschizi manual aplicația de activare.
+  * Text mai lizibil: termenii sunt reformatați (rânduri reîmpachetate, font
+    normal, fereastră mai mare), nu mai apar rupți și înghesuiți.
+  * NOX Suport mereu la îndemână: butonul „NOX Suport" (mesaj + cerere de
+    resetare a parolei) apare și pe stația activată, nu doar când e blocată.
+  * Toate noutățile NOX OS 1.0.23:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.23
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.22) development; urgency=medium
+
+  * Contract de licență și EULA la activare: înainte de introducerea codului
+    de licență apare un ecran cu termenii, cu opțiune de Accept sau Refuz. La
+    acceptare se continuă activarea și se pornește administrarea NOX Control;
+    la refuz stația intră într-o fereastră de migrare de 72h.
+  * Migrare 72h la refuz: datele personale se exportă automat într-o arhivă
+    ZIP (de copiat pe stick), iar după 72 de ore cheile de criptare se șterg.
+    Acceptarea oricând în interval oprește procesul.
+  * NOX Suport pe ecranul de blocare: poți scrie administratorului și poți
+    cere resetarea parolei chiar de pe ecranul de activare/blocare; resetarea
+    și mesajele se execută din NOX Control.
+  * Toate noutățile NOX OS 1.0.22:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.22
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.21) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.21.
+  * Toate noutățile NOX OS 1.0.21:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.21
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.20) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.20.
+  * Toate noutățile NOX OS 1.0.20:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.20
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 29 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.19) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.19.
+  * Toate noutățile NOX OS 1.0.19:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.19
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Mon, 28 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.18) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.18.
+  * Toate noutățile NOX OS 1.0.18:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.18
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Mon, 28 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.17) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.17.
+  * Toate noutățile NOX OS 1.0.17:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.17
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Mon, 28 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.16) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.16.
+  * Toate noutățile NOX OS 1.0.16:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.16
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.15) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.15.
+  * Toate noutățile NOX OS 1.0.15:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.15
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.14) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.14.
+  * Toate noutățile NOX OS 1.0.14:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.14
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.13) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.13.
+  * Toate noutățile NOX OS 1.0.13:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.13
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.12) development; urgency=medium
+
+  * Integrare fscrypt revizuită: autentificarea, deblocarea la logare,
+    blocarea la deconectare și schimbarea parolei sunt delegate profilului PAM
+    upstream libpam-fscrypt.
+  * Toate noutățile NOX OS 1.0.12:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.12
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.11) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.11.
+  * Toate noutățile NOX OS 1.0.11:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.11
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.10) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.10.
+  * Toate noutățile NOX OS 1.0.10:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.10
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Thu, 03 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.9) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.9.
+  * Toate noutățile NOX OS 1.0.9:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.9
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.8) development; urgency=medium
+
+  * Notele de versiune ale fiecărui pachet sunt incluse și în sistem
+    (/usr/share/doc/<pachet>/changelog.Debian.gz).
+  * Toate noutățile NOX OS 1.0.8:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.8
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.7) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.7.
+  * Toate noutățile NOX OS 1.0.7:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.7
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.6) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.6.
+  * Toate noutățile NOX OS 1.0.6:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.6
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.5) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.5.
+  * Toate noutățile NOX OS 1.0.5:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.5
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.4) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.4.
+  * Toate noutățile NOX OS 1.0.4:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.4
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.3) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.3.
+  * Toate noutățile NOX OS 1.0.3:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.3
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.2) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.2.
+  * Toate noutățile NOX OS 1.0.2:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.2
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.1) development; urgency=medium
+
+  * Fără modificări în acest pachet; reconstruit pentru NOX OS 1.0.1.
+  * Toate noutățile NOX OS 1.0.1:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.1
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Wed, 02 Dec 2026 12:00:00 +0200
+
+nox-license (1.0.0) development; urgency=medium
+
+  * Prima versiune Stable a NOX OS, ediția Home: desktop în limba română, Nix
+    AI local, Centrul de securitate, Centrul de aplicații și actualizări
+    semnate.
+  * Toate noutățile NOX OS 1.0.0:
+    https://thenewpagandawn.github.io/nox-os-updates/patch-notes.html#v1.0.0
+
+ -- NOX OS Project <noreply@nox-os.invalid>  Tue, 01 Dec 2026 12:00:00 +0200

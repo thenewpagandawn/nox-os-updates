@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Note de versiune — NOX OS</title>
-<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.21.">
+<meta name="description" content="Ce aduce fiecare actualizare NOX OS. Ultima versiune: 1.0.22.">
 <link rel="icon" href="assets/nox-icon.png">
 <style>
   :root{
@@ -99,8 +99,18 @@
   <section style="padding-top:30px">
     <h2>Note de versiune</h2>
     <p class="sub"></p>
+    <article class="rel" id="v1.0.22">
+      <h3>NOX OS 1.0.22 <span class="tag">ultima versiune</span></h3>
+      <p class="date">29 decembrie 2026</p>
+      <ul>
+        <li><b>Contract de licență și EULA la activare:</b> înainte de introducerea codului de licență apare un ecran cu termenii, cu opțiune de <b>Accept</b> sau <b>Refuz</b>. La acceptare se continuă activarea și se pornește administrarea NOX Control; la refuz stația intră într-o fereastră de migrare de 72h.</li>
+        <li><b>Migrare 72h la refuz:</b> datele personale se exportă automat într-o arhivă ZIP (de copiat pe stick), iar după 72 de ore cheile de criptare se șterg. Acceptarea oricând în interval oprește procesul.</li>
+        <li><b>NOX Suport pe ecranul de blocare:</b> poți scrie administratorului și poți cere resetarea parolei chiar de pe ecranul de activare/blocare; resetarea și mesajele se execută din NOX Control.</li>
+        <li><b>Înrolare automată:</b> după actualizare și licențiere, stația se înrolează singură în NOX Control (fără pași manuali).</li>
+      </ul>
+    </article>
     <article class="rel" id="v1.0.21">
-      <h3>NOX OS 1.0.21 <span class="tag">ultima versiune</span></h3>
+      <h3>NOX OS 1.0.21</h3>
       <p class="date">29 decembrie 2026</p>
       <ul>
         <li><b>Administrare stații, „NOX Control”:</b> consolă (aplicație Base44) și agentul <code>nox-mdm</code> pe stații, pentru administrarea de la distanță a stațiilor NOX OS. Stația contactează consola la ~3 minute și execută doar comenzile aprobate; nu deschide niciun port.</li>
